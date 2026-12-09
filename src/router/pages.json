@@ -82,5 +82,20 @@
 		},
 		"component": "../views/AI.vue",
 		"props": true
+	},
+	{
+		"path": "/disco",
+		"name": "Disco",
+		"meta": {
+			"page_id": "9",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "disco",
+			"location": 0
+		},
+		"component": "../views/Disco.vue",
+		"props": true
 	}
 ]
+
