@@ -41,6 +41,16 @@ const appStore = useAppStore();
 			</p>
 
 			<p>
+				One note about this page itself: it's part of my portfolio site, which I designed and
+				built with Vue 3 and TypeScript and deploy through Vercel — this page is a route I
+				added for this application. The site is honestly more complex than a portfolio needs
+				to be, with an Express backend and user authentication, because it didn't start as a
+				portfolio. It began as the web application for a local LLM system I built on a
+				Python/Node stack, and it grew from there. The next version of that system is the LLM
+				hub I'm building now.
+			</p>
+
+			<p>
 				Thanks for your time and consideration. I'm happy to talk whenever it works for you.
 			</p>
 
