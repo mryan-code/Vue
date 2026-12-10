@@ -138,5 +138,19 @@
 		},
 		"component": "../views/Orchid.vue",
 		"props": true
+	},
+	{
+		"path": "/canals",
+		"name": "Canals",
+		"meta": {
+			"page_id": "13",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "canals",
+			"location": 0
+		},
+		"component": "../views/Canals.vue",
+		"props": true
 	}
 ]
