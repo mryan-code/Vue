@@ -110,8 +110,7 @@
 		},
 		"component": "../views/GodaddyLuma.vue",
 		"props": true
-	}
-	,
+	},
 	{
 		"path": "/resume",
 		"name": "Resume",
@@ -124,6 +123,20 @@
 			"location": 1
 		},
 		"component": "../views/Resume.vue",
+		"props": true
+	},
+	{
+		"path": "/orchid",
+		"name": "Orchid",
+		"meta": {
+			"page_id": "12",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "orchid",
+			"location": 0
+		},
+		"component": "../views/Orchid.vue",
 		"props": true
 	}
 ]
