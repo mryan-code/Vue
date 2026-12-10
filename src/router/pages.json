@@ -96,6 +96,34 @@
 		},
 		"component": "../views/Disco.vue",
 		"props": true
+	},
+	{
+		"path": "/godaddy-luma",
+		"name": "GoDaddy Luma",
+		"meta": {
+			"page_id": "10",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "godaddy-luma",
+			"location": 0
+		},
+		"component": "../views/GodaddyLuma.vue",
+		"props": true
+	}
+	,
+	{
+		"path": "/resume",
+		"name": "Resume",
+		"meta": {
+			"page_id": "11",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "resume",
+			"location": 1
+		},
+		"component": "../views/Resume.vue",
+		"props": true
 	}
 ]
-
