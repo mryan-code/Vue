@@ -16,6 +16,9 @@ const appStore = useAppStore();
 				<a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">LinkedIn</a> |
 				<a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a>
 			</p>
+			<p class="resumeDownloadWrapper">
+				<a class="resumeDownload" href="/Matt-Ryan-Resume.pdf" download>Download PDF</a>
+			</p>
 		</div>
 		<div class="pageContent resumeBody">
 			<h2>Professional Summary</h2>
@@ -260,5 +263,24 @@ const appStore = useAppStore();
 	.resumeRoleMeta {
 		margin-bottom: 0.75rem;
 	}
+}
+
+.resumeDownloadWrapper {
+	margin-top: 1rem;
+}
+
+.resumeDownload {
+	display: inline-block;
+	background-color: var(--secondary);
+	color: var(--secondary-text);
+	border: 1px solid var(--secondary-accent);
+	box-shadow: var(--secondary-inner-shadow);
+	text-shadow: var(--secondary-text-shadow);
+	transition: all var(--duration) var(--function);
+	cursor: pointer;
+	padding: calc(var(--padding) / 2) calc(var(--padding) * 2);
+	border-radius: var(--radius);
+	text-decoration: none;
+	font-weight: bold;
 }
 </style>
