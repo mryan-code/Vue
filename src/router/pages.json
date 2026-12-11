@@ -180,5 +180,47 @@
 		},
 		"component": "../views/Miovision.vue",
 		"props": true
+	},
+	{
+		"path": "/charts",
+		"name": "Data Viz",
+		"meta": {
+			"page_id": "16",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "charts",
+			"location": 1
+		},
+		"component": "../views/Charts.vue",
+		"props": true
+	},
+	{
+		"path": "/lists",
+		"name": "Dynamic Lists",
+		"meta": {
+			"page_id": "17",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "lists",
+			"location": 1
+		},
+		"component": "../views/Lists.vue",
+		"props": true
+	},
+	{
+		"path": "/schedule",
+		"name": "Schedule",
+		"meta": {
+			"page_id": "18",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "schedule",
+			"location": 1
+		},
+		"component": "../views/Schedule.vue",
+		"props": true
 	}
 ]
