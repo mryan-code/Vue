@@ -264,5 +264,19 @@
 		},
 		"component": "../views/EverPro.vue",
 		"props": true
+	},
+	{
+		"path": "/fullscript",
+		"name": "Fullscript",
+		"meta": {
+			"page_id": "22",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "fullscript",
+			"location": 0
+		},
+		"component": "../views/Fullscript.vue",
+		"props": true
 	}
 ]
