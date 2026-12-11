@@ -152,5 +152,19 @@
 		},
 		"component": "../views/Canals.vue",
 		"props": true
+	},
+	{
+		"path": "/creatoriq",
+		"name": "CreatorIQ",
+		"meta": {
+			"page_id": "14",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "creatoriq",
+			"location": 0
+		},
+		"component": "../views/CreatorIQ.vue",
+		"props": true
 	}
 ]
