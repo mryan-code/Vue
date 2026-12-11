@@ -278,5 +278,19 @@
 		},
 		"component": "../views/Fullscript.vue",
 		"props": true
+		},
+	{
+		"path": "/saillent",
+		"name": "SAILLENT",
+		"meta": {
+			"page_id": "23",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "saillent",
+			"location": 0
+		},
+		"component": "../views/Saillent.vue",
+		"props": true
 	}
 ]
