@@ -166,5 +166,19 @@
 		},
 		"component": "../views/CreatorIQ.vue",
 		"props": true
+	},
+	{
+		"path": "/miovision",
+		"name": "Miovision",
+		"meta": {
+			"page_id": "15",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "miovision",
+			"location": 0
+		},
+		"component": "../views/Miovision.vue",
+		"props": true
 	}
 ]
