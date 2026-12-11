@@ -222,5 +222,33 @@
 		},
 		"component": "../views/Schedule.vue",
 		"props": true
+	},
+	{
+		"path": "/privacy",
+		"name": "Privacy Policy",
+		"meta": {
+			"page_id": "19",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "privacy",
+			"location": 0
+		},
+		"component": "../views/Privacy.vue",
+		"props": true
+	},
+	{
+		"path": "/terms",
+		"name": "Terms and Conditions",
+		"meta": {
+			"page_id": "20",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "terms",
+			"location": 0
+		},
+		"component": "../views/Terms.vue",
+		"props": true
 	}
 ]
