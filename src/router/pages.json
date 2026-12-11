@@ -250,5 +250,19 @@
 		},
 		"component": "../views/Terms.vue",
 		"props": true
+	},
+	{
+		"path": "/everpro",
+		"name": "EverPro",
+		"meta": {
+			"page_id": "21",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "everpro",
+			"location": 0
+		},
+		"component": "../views/EverPro.vue",
+		"props": true
 	}
 ]
