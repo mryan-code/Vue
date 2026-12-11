@@ -1,4 +1,6 @@
 <script lang="ts" setup>
+// embedded: rendered as a section on the Portfolio page (no page heading)
+withDefaults(defineProps<{ embedded?: boolean }>(), { embedded: false });
 import { onMounted, ref, watch } from "vue";
 import { VueDraggable } from "vue-draggable-plus";
 
@@ -131,7 +133,7 @@ const resetBoard = () => {
 <template>
 	<div class="showcaseContainer">
 		<div class="pageTitle">
-			<h1>Dynamic Lists</h1>
+			<h1 v-if="!embedded">Dynamic Lists</h1>
 			<p class="showcaseIntro">
 				A drag-and-drop board built with vue-draggable-plus. Create, rename, and delete lists;
 				add, edit, and prioritize items; drag items within and between lists, or drag whole

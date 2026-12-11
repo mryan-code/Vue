@@ -1,4 +1,6 @@
 <script lang="ts" setup>
+// embedded: rendered as a section on the Portfolio page (no page heading)
+withDefaults(defineProps<{ embedded?: boolean }>(), { embedded: false });
 import { computed, onMounted, ref } from "vue";
 import VChart from "vue-echarts";
 import { use } from "echarts/core";
@@ -159,7 +161,7 @@ const salaryOption = computed(() => ({
 <template>
 	<div class="showcaseContainer">
 		<div class="pageTitle">
-			<h1>Data Viz</h1>
+			<h1 v-if="!embedded">Data Viz</h1>
 			<p class="showcaseIntro">
 				Interactive charts built with Apache ECharts (vue-echarts), fed with real data from my
 				own job-search log — aggregated counts only, no company names. Submitted applications

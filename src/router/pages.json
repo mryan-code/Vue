@@ -190,7 +190,7 @@
 			"icon": null,
 			"auth_level": 3,
 			"slug": "charts",
-			"location": 1
+			"location": 0
 		},
 		"component": "../views/Charts.vue",
 		"props": true
@@ -204,7 +204,7 @@
 			"icon": null,
 			"auth_level": 3,
 			"slug": "lists",
-			"location": 1
+			"location": 0
 		},
 		"component": "../views/Lists.vue",
 		"props": true
@@ -218,7 +218,7 @@
 			"icon": null,
 			"auth_level": 3,
 			"slug": "schedule",
-			"location": 1
+			"location": 0
 		},
 		"component": "../views/Schedule.vue",
 		"props": true

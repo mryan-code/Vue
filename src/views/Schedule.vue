@@ -1,4 +1,6 @@
 <script lang="ts" setup>
+// embedded: rendered as a section on the Portfolio page (no page heading)
+withDefaults(defineProps<{ embedded?: boolean }>(), { embedded: false });
 import { computed, onMounted, ref } from "vue";
 import axios from "axios";
 
@@ -114,7 +116,7 @@ onMounted(loadAvailability);
 <template>
 	<div class="showcaseContainer">
 		<div class="pageTitle">
-			<h1>Schedule</h1>
+			<h1 v-if="!embedded">Schedule</h1>
 			<p class="showcaseIntro">
 				Book a one-hour call with me. Availability comes live from my Google Calendar through
 				my Express API — busy blocks only, never event details. Times shown in

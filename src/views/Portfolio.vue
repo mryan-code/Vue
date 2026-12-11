@@ -7,6 +7,9 @@ import { SquarePen, Trash, Copy, Mic, MicOff, Cog, Loader } from "@lucide/vue";
 import moment from "moment-timezone";
 // import draggable from "vuedraggable";
 import { VueDraggable as draggable } from "vue-draggable-plus";
+import Charts from "@/views/Charts.vue";
+import Lists from "@/views/Lists.vue";
+import Schedule from "@/views/Schedule.vue";
 // Deprecated: node-canvas is a Node native binding. Puzzle tiles are sliced with the browser HTML5 canvas instead.
 // import { createCanvas, loadImage } from "canvas";
 
@@ -487,6 +490,40 @@ onBeforeUnmount(() => {
 							:style="picturePuzzlePieceStyle(piece)"
 						></div>
 					</draggable>
+				</div>
+			</div>
+
+			<div class="portfolioItem">
+				<div class="portfolioItemTitle">
+					<h2>Data Viz</h2>
+				</div>
+				<div class="portfolioItemDescription">
+					<p>Interactive charts built with Apache ECharts, fed with real data from my own job-search log.</p>
+				</div>
+				<div class="portfolioItemContent">
+					<Charts embedded />
+				</div>
+			</div>
+			<div class="portfolioItem">
+				<div class="portfolioItemTitle">
+					<h2>Dynamic Lists</h2>
+				</div>
+				<div class="portfolioItemDescription">
+					<p>A drag-and-drop board: dynamically created lists and items, sortable, persisted to localStorage.</p>
+				</div>
+				<div class="portfolioItemContent">
+					<Lists embedded />
+				</div>
+			</div>
+			<div class="portfolioItem">
+				<div class="portfolioItemTitle">
+					<h2>Schedule</h2>
+				</div>
+				<div class="portfolioItemDescription">
+					<p>Book a one-hour call — live availability from my Google Calendar through my Express API.</p>
+				</div>
+				<div class="portfolioItemContent">
+					<Schedule embedded />
 				</div>
 			</div>
 		</div>
