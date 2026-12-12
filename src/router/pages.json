@@ -278,7 +278,7 @@
 		},
 		"component": "../views/Fullscript.vue",
 		"props": true
-		},
+	},
 	{
 		"path": "/saillent",
 		"name": "SAILLENT",
@@ -291,6 +291,20 @@
 			"location": 0
 		},
 		"component": "../views/Saillent.vue",
+		"props": true
+	},
+	{
+		"path": "/phaidra",
+		"name": "Phaidra",
+		"meta": {
+			"page_id": "24",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "phaidra",
+			"location": 0
+		},
+		"component": "../views/Phaidra.vue",
 		"props": true
 	}
 ]
