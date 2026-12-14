@@ -4,8 +4,8 @@ run-name: Deploy to HOST (${{ github.sha }})
 
 on:
   workflow_dispatch  # Manual only since 2026-11-10: the UI is hosted on Vercel now,
-  # so pushes to main no longer deploy to the mini or start the Vite server there.
-  # Run this workflow by hand if the mini deploy is ever needed again.
+  # so pushes to main no longer deploy to the Mac or start the Vite server there.
+  # Run this workflow by hand if the Mac (now Studio) deploy is ever needed again.
 
 # Bug fix: a second deploy's stop step matched `vite build` and then signaled that
 # process group. The group includes `npm run build`, so the in-progress build died
@@ -22,7 +22,7 @@ jobs:
     runs-on: 'ubuntu-26.04'
     env:
       DEPLOY_HOST: 'dev-domain.duckdns.org'
-      DEPLOY_PORT: '777'
+      DEPLOY_PORT: '333'  # Studio SSH (was 777 = Mac mini, sold/reset 2026-12-14)
       DEPLOY_USERNAME: 'inkt'
       DEPLOY_PATH: '~/Personal/Vue'
       API_PORT: '9876'
@@ -74,6 +74,7 @@ jobs:
             "$DEPLOY_USERNAME@$DEPLOY_HOST" \
             "SERVER_PORT='$SERVER_PORT' DEPLOY_PATH='$DEPLOY_PATH' bash -l -s" <<'REMOTE_COMMAND'
           set -euo pipefail
+          export PATH="$HOME/.nvm/versions/node/v22.21.1/bin:$PATH"  # Studio: login shell is Node v21, no pm2; Node 22 has pm2
 
           echo "Checking for existing server process."
           deploy_path="${DEPLOY_PATH/#\~/$HOME}"
@@ -432,7 +433,7 @@ jobs:
             -o BatchMode=yes \
             -o PasswordAuthentication=no \
             "$DEPLOY_USERNAME@$DEPLOY_HOST" \
-            "bash -lc 'cd ${deploy_path} && rm -rf dist node_modules/.cache node_modules/.vite && echo Remote frontend caches cleared.'"
+            "bash -lc 'export PATH=\$HOME/.nvm/versions/node/v22.21.1/bin:\$PATH && cd ${deploy_path} && rm -rf dist node_modules/.cache node_modules/.vite && echo Remote frontend caches cleared.'"
 
       - name: NPM install
         run: |
@@ -450,7 +451,7 @@ jobs:
             -o BatchMode=yes \
             -o PasswordAuthentication=no \
             "$DEPLOY_USERNAME@$DEPLOY_HOST" \
-            "bash -lc 'cd ${deploy_path} && echo Running npm install. && npm install && echo npm install finished.'"
+            "bash -lc 'export PATH=\$HOME/.nvm/versions/node/v22.21.1/bin:\$PATH && cd ${deploy_path} && echo Running npm install. && npm install && echo npm install finished.'"
 
        # Build the server
       - name: Build the server
@@ -469,7 +470,7 @@ jobs:
             -o BatchMode=yes \
             -o PasswordAuthentication=no \
             "$DEPLOY_USERNAME@$DEPLOY_HOST" \
-            "bash -lc 'cd ${deploy_path} && echo Running npm build. && npm run build && echo npm build finished.'"
+            "bash -lc 'export PATH=\$HOME/.nvm/versions/node/v22.21.1/bin:\$PATH && cd ${deploy_path} && echo Running npm build. && npm run build && echo npm build finished.'"
 
       # Start the server
       - name: Start the server
@@ -490,6 +491,7 @@ jobs:
             "$DEPLOY_USERNAME@$DEPLOY_HOST" \
             "SERVER_PORT='$SERVER_PORT' DEPLOY_PATH='$DEPLOY_PATH' bash -l -s" <<'REMOTE_COMMAND'
           set -euo pipefail
+          export PATH="$HOME/.nvm/versions/node/v22.21.1/bin:$PATH"  # Studio: login shell is Node v21, no pm2; Node 22 has pm2
           deploy_path="${DEPLOY_PATH/#\~/$HOME}"
 
           # Use a login Bash shell so the HOST user's PATH includes npm during SSH deploys.
@@ -588,6 +590,7 @@ jobs:
             "$DEPLOY_USERNAME@$DEPLOY_HOST" \
             "API_PATH='$API_PATH' bash -l -s" <<'REMOTE_COMMAND'
           set -euo pipefail
+          export PATH="$HOME/.nvm/versions/node/v22.21.1/bin:$PATH"  # Studio: login shell is Node v21, no pm2; Node 22 has pm2
           echo "Restarting API server on HOST."
           api_path="${API_PATH/#\~/$HOME}"
           cd "$api_path"

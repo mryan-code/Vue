@@ -17,7 +17,7 @@ jobs:
       VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
       VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
       DEPLOY_HOST: 'dev-domain.duckdns.org'
-      DEPLOY_PORT: '777'
+      DEPLOY_PORT: '333'  # Studio SSH (was 777 = Mac mini, sold/reset 2026-12-14)
       DEPLOY_USERNAME: 'inkt'
       API_PATH: '~/Personal/API'
       SSH_KEEPALIVE_OPTIONS: "-o ServerAliveInterval=30 -o ServerAliveCountMax=4 -o TCPKeepAlive=yes"
@@ -93,6 +93,7 @@ jobs:
             "$DEPLOY_USERNAME@$DEPLOY_HOST" \
             "API_PATH='$API_PATH' bash -l -s" <<'REMOTE_COMMAND'
           set -euo pipefail
+          export PATH="$HOME/.nvm/versions/node/v22.21.1/bin:$PATH"  # Studio: login shell is Node v21, no pm2; Node 22 has pm2
           echo "Restarting API server on HOST."
           api_path="${API_PATH/#\~/$HOME}"
           cd "$api_path"
