@@ -45,19 +45,16 @@ withDefaults(
 		Thanks for your time and consideration. I'm happy to talk whenever it works for you.
 	</p>
 	<p class="coverSignoff">
-		Matthew (Matt) Ryan<br />
+		<strong>Matthew (Matt) Ryan</strong><br />
 		St. Catharines, ON | (905) 327-1596<br />
-		<a href="https://github.com/mryan-code" target="_blank" rel="noopener">{{
+		<ul>
+			<li><a href="https://github.com/mryan-code" target="_blank" rel="noopener">{{
 			signoff === "short" ? "GitHub" : "GitHub Profile"
-		}}</a>
-		|
-		<a
-			href="https://www.linkedin.com/in/matthew-ryan-32179b305"
-			target="_blank"
-			rel="noopener"
-			>{{ signoff === "short" ? "LinkedIn" : "LinkedIn Profile" }}</a
-		>
-		|
-		<a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a>
+		}}</a></li>
+		<li><a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">{{
+			signoff === "short" ? "LinkedIn" : "LinkedIn Profile"
+		}}</a></li>
+		<li><a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a></li>
+	</ul>
 	</p>
 </template>
