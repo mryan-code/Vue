@@ -348,5 +348,19 @@
 		},
 		"component": "../views/Xsolla.vue",
 		"props": true
+	},
+	{
+		"path": "/ascend",
+		"name": "Ascend",
+		"meta": {
+			"page_id": "28",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "ascend",
+			"location": 0
+		},
+		"component": "../views/Ascend.vue",
+		"props": true
 	}
 ]
