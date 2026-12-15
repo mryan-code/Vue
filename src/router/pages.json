@@ -446,5 +446,19 @@
 		},
 		"component": "../views/GitLaw.vue",
 		"props": true
+	},
+	{
+		"path": "/synthires",
+		"name": "Synthires",
+		"meta": {
+			"page_id": "35",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "synthires",
+			"location": 0
+		},
+		"component": "../views/Synthires.vue",
+		"props": true
 	}
 ]
