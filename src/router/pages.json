@@ -432,5 +432,19 @@
 		},
 		"component": "../views/ThoughtExchange.vue",
 		"props": true
+	},
+	{
+		"path": "/gitlaw",
+		"name": "GitLaw",
+		"meta": {
+			"page_id": "34",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "gitlaw",
+			"location": 0
+		},
+		"component": "../views/GitLaw.vue",
+		"props": true
 	}
 ]
