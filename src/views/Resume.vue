@@ -42,8 +42,7 @@ const appStore = useAppStore();
 				Responsive Design, Vuetify, Tailwind, Sequelize (ORM), Swagger, AWS (RDS, ECS,
 				S3, Location Service, MediaConvert, Transcribe, Translate), Docker, CI/CD, Vercel, PM2, Redis,
 				RabbitMQ, NPM, MCP, Firebase, Push Notifications, Jest, Cypress, Playwright, Cursor, GitHub
-				Copilot, Claude, Mixpanel, Smartlook, Google Analytics, Error Tracking, Responsive Design,
-				Joomla, Drupal, WebRTC, SSL/TLS, CORS
+				Copilot, Claude, Mixpanel, Smartlook, Google Analytics, Error Tracking,	Joomla, Drupal, WebRTC, SSL/TLS, CORS
 			</p>
 			<p>
 				<strong>Familiar:</strong> Redux, Python, Zustand, Selenium, PHPUnit, PostgreSQL, Next.js,
