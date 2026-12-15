@@ -15,10 +15,12 @@ const appStore = useAppStore();
 			<p class="resumeContact">
 				St. Catharines, Ontario, Canada<br />
 				(905) 327-1596 | <a href="mailto:coded.cortex@gmail.com">coded.cortex@gmail.com</a><br />
-				<a href="https://github.com/mryan-code" target="_blank" rel="noopener">GitHub</a> |
-				<a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">LinkedIn</a> |
-				<a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a> |
-				<a href="/drafttherecord">Cover Letter</a>
+				<ul>
+					<li><a href="https://github.com/mryan-code" target="_blank" rel="noopener">GitHub</a></li>
+					<li><a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">LinkedIn</a></li>
+					<li><a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a></li>
+					<li><a href="/drafttherecord">Cover Letter</a></li>
+				</ul>
 			</p>
 			<p class="resumeDownloadWrapper">
 				<a class="resumeDownload" href="/MRyan-Resume-DraftTheRecord.pdf" download>Download Resume (PDF)</a>

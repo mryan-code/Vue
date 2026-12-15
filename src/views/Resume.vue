@@ -12,9 +12,12 @@ const appStore = useAppStore();
 			<p class="resumeContact">
 				St. Catharines, Ontario, Canada<br />
 				(905) 327-1596 | <a href="mailto:coded.cortex@gmail.com">coded.cortex@gmail.com</a><br />
-				<a href="https://github.com/mryan-code" target="_blank" rel="noopener">GitHub</a> |
-				<a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">LinkedIn</a> |
-				<a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a>
+				<ul>
+					<li><a href="https://github.com/mryan-code" target="_blank" rel="noopener">GitHub</a></li>
+					<li><a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">LinkedIn</a></li>
+					<li><a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a></li>
+					<li><a href="/drafttherecord">Cover Letter</a></li>
+				</ul>
 			</p>
 			<p class="resumeDownloadWrapper">
 				<a class="resumeDownload" href="/Matt-Ryan-Resume.pdf" download>Download PDF</a>
@@ -36,8 +39,7 @@ const appStore = useAppStore();
 			<p>
 				<strong>Expert:</strong> TypeScript, JavaScript, Vue.js, Pinia, Node.js, Express.js, HTML5,
 				CSS3, SCSS, REST APIs, Authentication, OAuth/JWT, WebSockets, Git, PHP, SQL, MySQL,
-				MariaDB,
-				jQuery, Bootstrap, Axios, WordPress
+				MariaDB, jQuery, Bootstrap, Axios, WordPress
 			</p>
 			<p>
 				<strong>Proficient:</strong> React, Design Systems, Accessibility (WCAG), Figma, UI/UX,
