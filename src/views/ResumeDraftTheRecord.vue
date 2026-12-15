@@ -28,7 +28,7 @@ const appStore = useAppStore();
 			<h2>Professional Summary</h2>
 			<p>
 				Senior full-stack engineer with 12+ years building production web applications end to end —
-				TypeScript, React, Vue.js, and Node.js (6 years each professionally), backend APIs and data
+				TypeScript, React, Vue.js, and Node.js, backend APIs and data
 				models, and realtime systems over custom WebSockets. Most recently in the legal sector at
 				eCustom, I architected a real-time telecom platform with a browser dialer, agent queues,
 				and live diagnostics, handling very sensitive data under strict protocols. Earlier:

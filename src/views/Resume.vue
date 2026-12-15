@@ -34,19 +34,21 @@ const appStore = useAppStore();
 
 			<h2>Technical Skills</h2>
 			<p>
-				<strong>Expert:</strong> TypeScript, JavaScript, Vue.js, Pinia, Node.js, Express.js, PHP, SQL,
-				MySQL, MariaDB, HTML5, CSS3, SCSS, REST APIs, Authentication, OAuth/JWT, WebSockets, Git,
+				<strong>Expert:</strong> TypeScript, JavaScript, Vue.js, Pinia, Node.js, Express.js, HTML5,
+				CSS3, SCSS, REST APIs, Authentication, OAuth/JWT, WebSockets, Git, PHP, SQL, MySQL,
+				MariaDB,
 				jQuery, Bootstrap, Axios, WordPress
 			</p>
 			<p>
-				<strong>Proficient:</strong> React, Vuetify, Tailwind, Sequelize (ORM), Swagger, AWS (RDS, ECS,
+				<strong>Proficient:</strong> React, Design Systems, Accessibility (WCAG), Figma, UI/UX,
+				Responsive Design, Vuetify, Tailwind, Sequelize (ORM), Swagger, AWS (RDS, ECS,
 				S3, Location Service, MediaConvert, Transcribe, Translate), Docker, CI/CD, Vercel, PM2, Redis,
 				RabbitMQ, NPM, MCP, Firebase, Push Notifications, Jest, Cypress, Playwright, Cursor, GitHub
 				Copilot, Claude, Mixpanel, Smartlook, Google Analytics, Error Tracking, Responsive Design,
-				UI/UX, Accessibility (WCAG), Joomla, Drupal, WebRTC, SSL/TLS, CORS
+				Joomla, Drupal, WebRTC, SSL/TLS, CORS
 			</p>
 			<p>
-				<strong>Familiar:</strong> Redux, Python, GCP, Zustand, Selenium, PHPUnit, PostgreSQL, Next.js,
+				<strong>Familiar:</strong> Redux, Python, Zustand, Selenium, PHPUnit, PostgreSQL, Next.js,
 				Three.js
 			</p>
 			<p>
@@ -71,7 +73,7 @@ const appStore = useAppStore();
 			</p>
 			<p>
 				<strong>LLM integration:</strong> integrated the ChatGPT API into production workflows at P4P,
-				alongside dozens of other third-party API integrations across my projects.
+				alongside countless other third-party API integrations across my projects.
 			</p>
 			<p>
 				<strong>Self-hosted AI infrastructure:</strong> designed and operate a local LLM stack on Apple
@@ -126,15 +128,15 @@ const appStore = useAppStore();
 			<h3>Software Engineer</h3>
 			<p class="resumeRoleMeta">P4P Marketing — Niagara Falls, New York<br />September 2019 – January 2025</p>
 			<p>
-				I spent five-plus years as the engineering backbone across 100+ projects — full-stack PHP
-				apps on a legacy PHP 5.3 stack, Twilio Voice/SMS automation bridged through a dedicated
+				I spent five-plus years as the engineering backbone across countless projects — full-stack PHP
+				apps on a legacy PHP 5.3 stack, Twilio phone-line testing and SMS/MMS bridged through a dedicated
 				PHP 7 service, and phone-line monitoring with real-time alerting that cut downtime and made
 				production debugging dramatically faster.
 			</p>
 			<ul>
 				<li>Developed full-stack business applications in PHP 5.3 — including reporting dashboards, scheduling systems, and QA evaluation platforms — writing version-compatible code for the legacy stack.</li>
 				<li>Integrated third-party REST APIs across client projects, including Twilio, SendGrid, Google Calendar, Google Maps/Places, ChatGPT API, Pusher, and others.</li>
-				<li>Integrated Twilio Voice/SMS (which requires PHP 7) via a separate dedicated server, bridged to the main PHP 5.3 application over cURL — powering automated customer communications without disrupting the legacy platform.</li>
+				<li>Integrated Twilio phone-line testing and SMS/MMS (which requires PHP 7) via a separate dedicated server, bridged to the main PHP 5.3 application over cURL — powering automated customer communications without disrupting the legacy platform.</li>
 				<li>Built a phone testing system based on Twilio Voice, and an internal task system for the team.</li>
 				<li>Built scheduling workflows using the Google Calendar API.</li>
 				<li>Kept scheduling data in sync across Google and Microsoft calendar services, reacting to changes made outside the platform.</li>
@@ -150,15 +152,16 @@ const appStore = useAppStore();
 			<h3>Senior Web Developer &amp; Owner</h3>
 			<p class="resumeRoleMeta">MJR Solutions — St. Catharines, Ontario<br />June 2013 – September 2019</p>
 			<p>
-				I ran my own software practice for six years — custom web apps, WordPress themes and
-				plugins built from scratch, and database-driven platforms, owning everything from
-				requirements through deployment and client relationships.
+				I ran my own design-focused software practice for six years — countless client sites, custom
+				themes and components, interactive prototypes that became production UI, and direct work
+				with designers on feedback-driven iteration, owning everything from requirements through
+				deployment.
 			</p>
 			<ul>
 				<li>Built custom web applications, WordPress themes, and plugins from the ground up.</li>
 				<li>Developed database-driven platforms using PHP, JavaScript, and MySQL.</li>
 				<li>Managed complete project lifecycles from requirements and technical planning through deployment and ongoing support.</li>
-				<li>Designed responsive, accessible interfaces with a focus on usability and performance.</li>
+				<li>Designed responsive, accessible interfaces with a focus on usability and performance — design-to-code was the core of the practice: client brand guidelines in, production interfaces out.</li>
 				<li>Performed SEO, performance, and accessibility optimization on client platforms.</li>
 				<li>Managed client relationships, project scheduling, technical consulting, and business operations.</li>
 				<li>Built a custom scheduling system on Cronofy that let clients check my availability and book meetings directly.</li>
