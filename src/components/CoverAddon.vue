@@ -51,10 +51,10 @@ withDefaults(
 			<li><a href="https://github.com/mryan-code" target="_blank" rel="noopener">{{
 			signoff === "short" ? "GitHub" : "GitHub Profile"
 		}}</a></li>
-		<li><a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">{{
-			signoff === "short" ? "LinkedIn" : "LinkedIn Profile"
-		}}</a></li>
-		<li><a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a></li>
-	</ul>
+			<li><a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">{{
+				signoff === "short" ? "LinkedIn" : "LinkedIn Profile"
+			}}</a></li>
+			<li><a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a></li>
+		</ul>
 	</p>
 </template>
