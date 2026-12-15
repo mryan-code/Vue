@@ -320,5 +320,19 @@
 		},
 		"component": "../views/DuckDuckGo.vue",
 		"props": true
+	},
+	{
+		"path": "/mte-logistix",
+		"name": "MteLogistix",
+		"meta": {
+			"page_id": "26",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "mte-logistix",
+			"location": 0
+		},
+		"component": "../views/MteLogistix.vue",
+		"props": true
 	}
 ]
