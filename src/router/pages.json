@@ -405,4 +405,19 @@
 		"component": "../views/InsightRX.vue",
 		"props": true
 	}
+	,
+	{
+		"path": "/sureel",
+		"name": "Sureel",
+		"meta": {
+			"page_id": "32",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "sureel",
+			"location": 0
+		},
+		"component": "../views/Sureel.vue",
+		"props": true
+	}
 ]
