@@ -460,5 +460,19 @@
 		},
 		"component": "../views/Synthires.vue",
 		"props": true
+	},
+	{
+		"path": "/searchvelocity",
+		"name": "SearchVelocity",
+		"meta": {
+			"page_id": "36",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "searchvelocity",
+			"location": 0
+		},
+		"component": "../views/SearchVelocity.vue",
+		"props": true
 	}
 ]
