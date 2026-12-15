@@ -334,5 +334,19 @@
 		},
 		"component": "../views/MteLogistix.vue",
 		"props": true
+	},
+	{
+		"path": "/xsolla",
+		"name": "Xsolla",
+		"meta": {
+			"page_id": "27",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "xsolla",
+			"location": 0
+		},
+		"component": "../views/Xsolla.vue",
+		"props": true
 	}
 ]
