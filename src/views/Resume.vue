@@ -16,7 +16,6 @@ const appStore = useAppStore();
 					<li><a href="https://github.com/mryan-code" target="_blank" rel="noopener">GitHub</a></li>
 					<li><a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">LinkedIn</a></li>
 					<li><a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a></li>
-					<li><a href="/drafttherecord">Cover Letter</a></li>
 				</ul>
 			</p>
 			<p class="resumeDownloadWrapper">
