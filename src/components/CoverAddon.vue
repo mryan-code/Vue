@@ -18,11 +18,13 @@ withDefaults(
 <template>
 	<p v-if="order === 'thanks-first' && thanks === 'full'">
 		Thanks for your time and consideration,<br />
-		Matthew (Matt) Ryan<br />
+		<strong>Matthew (Matt) Ryan</strong><br />
 		St. Catharines, ON | (905) 327-1596<br />
-		GitHub: https://github.com/mryan-code | LinkedIn:
-		https://www.linkedin.com/in/matthew-ryan-32179b305 | Portfolio:
-		https://vue-alpha-gray.vercel.app/
+		<ul>
+			<li>GitHub: <a href="https://github.com/mryan-code" target="_blank" rel="noopener">github.com/mryan-code</a></li>
+			<li>LinkedIn: <a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">linkedin.com/in/matthew-ryan-32179b305</a></li>
+			<li>Portfolio: <a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">vue-alpha-gray.vercel.app/</a></li>
+		</ul>
 	</p>
 	<p>
 		One note about this page itself: it's part of my portfolio site, which I designed and built
