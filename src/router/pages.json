@@ -404,8 +404,7 @@
 		},
 		"component": "../views/InsightRX.vue",
 		"props": true
-	}
-	,
+	},
 	{
 		"path": "/sureel",
 		"name": "Sureel",
@@ -418,6 +417,20 @@
 			"location": 0
 		},
 		"component": "../views/Sureel.vue",
+		"props": true
+	},
+	{
+		"path": "/thoughtexchange",
+		"name": "ThoughtExchange",
+		"meta": {
+			"page_id": "33",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "thoughtexchange",
+			"location": 0
+		},
+		"component": "../views/ThoughtExchange.vue",
 		"props": true
 	}
 ]
