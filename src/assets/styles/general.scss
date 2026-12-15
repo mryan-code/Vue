@@ -2701,3 +2701,66 @@ textarea {
 		margin-top: 2rem;
 	}
 }
+
+/* --- Resume pages --- */
+.resumeClass {
+	.resumeHeadline {
+		font-size: 1.25rem;
+		margin-bottom: 0.5rem;
+	}
+
+	.resumeContact {
+		line-height: 1.6;
+	}
+
+	.resumeBody {
+		max-width: 48rem;
+		line-height: 1.6;
+
+		h2 {
+			margin-top: 2rem;
+			margin-bottom: 0.75rem;
+		}
+
+		h3 {
+			margin-top: 1.5rem;
+			margin-bottom: 0.25rem;
+		}
+
+		p {
+			margin-bottom: 1rem;
+		}
+
+		ul {
+			margin-bottom: 1rem;
+			padding-left: 1.25rem;
+
+			li {
+				margin-bottom: 0.35rem;
+			}
+		}
+
+		.resumeRoleMeta {
+			margin-bottom: 0.75rem;
+		}
+	}
+
+	.resumeDownloadWrapper {
+		margin-top: 1rem;
+	}
+
+	.resumeDownload {
+		display: inline-block;
+		background-color: var(--secondary);
+		color: var(--secondary-text);
+		border: 1px solid var(--secondary-accent);
+		box-shadow: var(--secondary-inner-shadow);
+		text-shadow: var(--secondary-text-shadow);
+		transition: all var(--duration) var(--function);
+		cursor: pointer;
+		padding: calc(var(--padding) / 2) calc(var(--padding) * 2);
+		border-radius: var(--radius);
+		text-decoration: none;
+		font-weight: bold;
+	}
+}
