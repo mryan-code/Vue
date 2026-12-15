@@ -18,9 +18,6 @@ const appStore = useAppStore();
 					<li><a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a></li>
 				</ul>
 			</p>
-			<p class="resumeDownloadWrapper">
-				<a class="resumeDownload" href="/Matt-Ryan-Resume.pdf" download>Download PDF</a>
-			</p>
 		</div>
 		<div class="pageContent resumeBody">
 			<h2>Professional Summary</h2>
@@ -222,6 +219,10 @@ const appStore = useAppStore();
 			<p>
 				<strong>mryan-code-google-docs-to-html</strong> — published npm package converting Google Docs
 				API documents to HTML (Node.js, googleapis).
+			</p>
+
+			<p class="resumeDownloadWrapper">
+				<a class="resumeDownload" href="/Matt-Ryan-Resume.pdf" download>Download PDF</a>
 			</p>
 		</div>
 	</div>
