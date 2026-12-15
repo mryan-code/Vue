@@ -2687,3 +2687,17 @@ textarea {
 		margin-right: calc(var(--padding) / 2);
 	}
 }
+
+/* --- Cover letter pages --- */
+.coverLetter {
+	max-width: 44rem;
+	line-height: 1.6;
+
+	p {
+		margin-bottom: 1rem;
+	}
+
+	.coverSignoff {
+		margin-top: 2rem;
+	}
+}

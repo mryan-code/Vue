@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { useAppStore } from "@/store/app";
+import CoverAddon from "@/components/CoverAddon.vue";
 
 const appStore = useAppStore();
 </script>
@@ -9,7 +10,7 @@ const appStore = useAppStore();
 		<div class="pageTitle">
 			<h1>Matt Ryan — Cover Letter for GoDaddy</h1>
 		</div>
-		<div class="pageContent godaddyLumaLetter">
+		<div class="pageContent coverLetter">
 			<p>Dear Lumanaries Team,</p>
 
 			<p><strong>TL;DR:</strong></p>
@@ -57,40 +58,8 @@ const appStore = useAppStore();
 				name them than leave you to find them.
 			</p>
 
-			<p>
-				One note about this page itself: it's part of my portfolio site, which I designed and
-				built with Vue 3 and TypeScript and deploy through Vercel — this page is a route I
-				added for this application. The site is honestly more complex than a portfolio needs
-				to be, with an Express backend and user authentication, because it didn't start as a
-				portfolio. It began as the web application for a local LLM system I built on a
-				Python/Node stack, and it grew from there. The next version of that system is the LLM
-				hub I'm building now.
-			</p>
-
-			<p>Thanks for your time and consideration,</p>
-
-			<p class="godaddyLumaSignoff">
-				Matthew (Matt) Ryan<br />
-				St. Catharines, ON | (905) 327-1596<br />
-				<a href="https://github.com/mryan-code" target="_blank" rel="noopener">GitHub Profile</a> |
-				<a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener">LinkedIn Profile</a> |
-				<a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a>
-			</p>
+			<CoverAddon :resume-url="null" thanks="short" order="note-first" />
 		</div>
 	</div>
 </template>
 
-<style lang="scss" scoped>
-.godaddyLumaLetter {
-	max-width: 44rem;
-	line-height: 1.6;
-
-	p {
-		margin-bottom: 1rem;
-	}
-
-	.godaddyLumaSignoff {
-		margin-top: 2rem;
-	}
-}
-</style>

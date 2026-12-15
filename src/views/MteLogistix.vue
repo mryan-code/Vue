@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { useAppStore } from "@/store/app";
+import CoverAddon from "@/components/CoverAddon.vue";
 
 const appStore = useAppStore();
 </script>
@@ -9,7 +10,7 @@ const appStore = useAppStore();
 		<div class="pageTitle">
 			<h1>Matt Ryan — Cover Letter for MTE Logistix</h1>
 		</div>
-		<div class="pageContent mteLogistixLetter">
+		<div class="pageContent coverLetter">
 			<p>Dear MTE Logistix Team,</p>
 			<p><strong>TL;DR:</strong></p>
 			<p>Senior full stack developer with 12+ years of experience, applying for the Senior Full Stack Developer role. TypeScript with React, Vue, and Node.js is my daily stack (6 years of each professionally), and the core of this job — integrations between systems, replacing legacy platforms, internal dashboards, and practical AI workflows — is the work I have already done: countless REST API integrations at P4P in the moving industry, real-time operational dashboards and queues at eCustom, and AI agents I direct and verify daily. I have also stood on production floors myself, at Elmwood Kitchens and Maplecraft Doors, so operations reality is not abstract to me. The gap, plainly: I have no warehouse management, transportation management, or ERP platform experience — what I bring is the integration and application layer that connects those systems. Based in St. Catharines, Ontario, remote, and open to travel to Alberta.</p>
@@ -20,40 +21,8 @@ const appStore = useAppStore();
 			<p>I also know the floor this software serves. Earlier in my career I worked at Elmwood Kitchens surfacing cabinet doors and building custom units, then at Maplecraft Doors, and rust-proofing car parts before that. When an operations team says a screen does not match how the work actually flows, I understand that complaint from the receiving end, and I build accordingly.</p>
 			<p>The gaps, plainly. First, warehouse management, transportation management, and ERP systems: I have not worked inside those platforms, and I will not claim otherwise. What transfers is the layer around them — REST integrations, data pipelines and KPI reporting, legacy replacement, and dashboards — plus senior fundamentals and a habit of teaching myself new technology by building with it; AI tooling collapses that ramp-up to weeks, not quarters. Second, Python is working-level for me — scripting, data processing, and self-taught automation — not a primary language. Third, Next.js is familiar territory rather than deep; React, Vue, and Node are where my production years are.</p>
 			<p>At the end of the day, this is the combination I want: a company modernizing how it operates, a senior role with real ownership from requirements through production support, and software that makes physical operations run better. I would welcome the chance to walk through past work — the integrations, the tradeoffs, and the decisions behind them.</p>
-			<p>One note about this page itself: it&#x27;s part of my portfolio site, which I designed and built with Vue 3 and TypeScript and deploy through Vercel — this page is a route I added for this application. The site is honestly more complex than a portfolio needs to be, with an Express backend and user authentication, because it didn&#x27;t start as a portfolio. It began as the web application for a local LLM system I built on a Python/Node stack, and it grew from there. The next version of that system is the LLM hub I&#x27;m building now.</p>
-			<p>
-				My resume:
-				<a href="https://vue-alpha-gray.vercel.app/resume" target="_blank" rel="noopener"
-					>https://vue-alpha-gray.vercel.app/resume</a
-				>
-			</p>
-			<p>Thanks for your time and consideration,</p>
-
-			<p class="mteLogistixSignoff">
-				Matthew (Matt) Ryan<br />
-				St. Catharines, ON | (905) 327-1596<br />
-				<a href="https://github.com/mryan-code" target="_blank" rel="noopener">GitHub Profile</a> |
-				<a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener"
-					>LinkedIn Profile</a
-				>
-				|
-				<a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a>
-			</p>
+			<CoverAddon thanks="short" order="note-first" />
 		</div>
 	</div>
 </template>
 
-<style lang="scss" scoped>
-.mteLogistixLetter {
-	max-width: 44rem;
-	line-height: 1.6;
-
-	p {
-		margin-bottom: 1rem;
-	}
-
-	.mteLogistixSignoff {
-		margin-top: 2rem;
-	}
-}
-</style>

@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { useAppStore } from "@/store/app";
+import CoverAddon from "@/components/CoverAddon.vue";
 
 const appStore = useAppStore();
 </script>
@@ -9,7 +10,7 @@ const appStore = useAppStore();
 		<div class="pageTitle">
 			<h1>Matt Ryan — Cover Letter for DraftTheRecord</h1>
 		</div>
-		<div class="pageContent draftLetter">
+		<div class="pageContent coverLetter">
 			<p>Dear DraftTheRecord Team,</p>
 			<p><strong>TL;DR:</strong></p>
 			<p>Senior full-stack engineer with 12+ years of experience, applying for the Full Stack Engineer role. The overlap is unusually direct: my most recent work was in the legal sector at eCustom, building a real-time telecom platform — browser dialer, agent queues, live diagnostics over custom WebSockets — in TypeScript, Vue, React, and Node. Realtime collaboration, backend APIs and data models, file and audio workflows, accessibility, and owning features from design through launch are my normal work. Based in St. Catharines, Ontario, Canada.</p>
@@ -20,42 +21,8 @@ const appStore = useAppStore();
 			<p>On the AI side, this is daily practice. I oversee multiple AI agents performing tasks — Grok Build (Cursor) as my daily driver for complex work, Claude for architecture thinking, several MCP servers in development — keeping explicit control of parameters and constraints and verifying live behaviour before shipping. I also built and run a self-hosted local LLM system with chat, vision, and voice. I integrate ML capabilities into product surfaces; I do not train models, and I will not claim otherwise. Partnering with ML engineers to expose model capabilities through intuitive experiences is exactly the lane I want.</p>
 			<p>The gaps, plainly. Next.js is familiar territory, not deep — my production React and Vue work has run on other stacks. Python is working-level for me, not my primary language; I taught it to myself at P4P and use it in my local LLM work, but TypeScript and Node are home. Document viewers specifically I have not owned, though complex data-heavy interfaces and realtime review tooling I have. Programming is language-agnostic to a point, senior fundamentals transfer, and AI tooling collapses ramp-up to weeks, not quarters; I teach myself new technology by building apps outside my comfort zone, which is how most of my stack was learned.</p>
 			<p>At the end of the day, this role is legal-sector realtime product work with ML underneath — the intersection I already live in. I would welcome the chance to walk through past work: the user problems, the tradeoffs, and the decisions behind them.</p>
-			<p>Thanks for your time and consideration,
-Matthew (Matt) Ryan
-St. Catharines, ON | (905) 327-1596
-GitHub: https://github.com/mryan-code | LinkedIn: https://www.linkedin.com/in/matthew-ryan-32179b305 | Portfolio: https://vue-alpha-gray.vercel.app/</p>
-			<p>One note about this page itself: it&#x27;s part of my portfolio site, which I designed and built with Vue 3 and TypeScript and deploy through Vercel — this page is a route I added for this application. The site is honestly more complex than a portfolio needs to be, with an Express backend and user authentication, because it didn&#x27;t start as a portfolio. It began as the web application for a local LLM system I built on a Python/Node stack, and it grew from there. The next version of that system is the LLM hub I&#x27;m building now.</p>
-			<p>
-				My resume:
-				<a href="https://vue-alpha-gray.vercel.app/resume-drafttherecord" target="_blank" rel="noopener"
-					>https://vue-alpha-gray.vercel.app/resume-drafttherecord</a
-				>
-			</p>
-			<p class="draftSignoff">
-				Matthew (Matt) Ryan<br />
-				St. Catharines, ON | (905) 327-1596<br />
-				<a href="https://github.com/mryan-code" target="_blank" rel="noopener">GitHub Profile</a> |
-				<a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener"
-					>LinkedIn Profile</a
-				>
-				|
-				<a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a>
-			</p>
+			<CoverAddon resume-url="https://vue-alpha-gray.vercel.app/resume-drafttherecord" />
 		</div>
 	</div>
 </template>
 
-<style lang="scss" scoped>
-.draftLetter {
-	max-width: 44rem;
-	line-height: 1.6;
-
-	p {
-		margin-bottom: 1rem;
-	}
-
-	.draftSignoff {
-		margin-top: 2rem;
-	}
-}
-</style>

@@ -1,5 +1,6 @@
 <script lang="ts" setup>
 import { useAppStore } from "@/store/app";
+import CoverAddon from "@/components/CoverAddon.vue";
 
 const appStore = useAppStore();
 </script>
@@ -9,7 +10,7 @@ const appStore = useAppStore();
 		<div class="pageTitle">
 			<h1>Matt Ryan — Cover Letter for Miovision</h1>
 		</div>
-		<div class="pageContent miovisionLetter">
+		<div class="pageContent coverLetter">
 			<p>Dear Miovision Team,</p>
 
 			<p><strong>TL;DR:</strong></p>
@@ -26,42 +27,8 @@ const appStore = useAppStore();
 
 			<p>The gaps, plainly, so there are no surprises. I have not run Java, Kotlin, or C# in production, so I will not claim otherwise, and I will not dress up adjacent hardware and networking experience as production edge-device work. What I bring instead is production depth in TypeScript/Node, real-time and event-driven systems, and an AI-native workflow that is already how I ship. Your posting says the stack is secondary to how an engineer thinks and builds, and that matches how I work: programming is language-agnostic to a point — senior fundamentals transfer, AI-assisted learning collapses the ramp-up, and I teach myself new technology by building a working app outside my comfort zone. That is how I would close any language or edge-platform gap: weeks, not quarters, to be productive, with the honesty to say what I have and have not done until then.</p>
 
-			<p>One note about this page itself: it's part of my portfolio site, which I designed and built with Vue 3 and TypeScript and deploy through Vercel — this page is a route I added for this application. The site is honestly more complex than a portfolio needs to be, with an Express backend and user authentication, because it didn't start as a portfolio. It began as the web application for a local LLM system I built on a Python/Node stack, and it grew from there. The next version of that system is the LLM hub I'm building now.</p>
-
-			<p>
-				My resume:
-				<a href="https://vue-alpha-gray.vercel.app/resume" target="_blank" rel="noopener"
-					>https://vue-alpha-gray.vercel.app/resume</a
-				>
-			</p>
-
-			<p>Thanks for your time and consideration,</p>
-
-			<p class="miovisionSignoff">
-				Matthew (Matt) Ryan<br />
-				St. Catharines, ON | (905) 327-1596<br />
-				<a href="https://github.com/mryan-code" target="_blank" rel="noopener">GitHub Profile</a> |
-				<a href="https://www.linkedin.com/in/matthew-ryan-32179b305" target="_blank" rel="noopener"
-					>LinkedIn Profile</a
-				>
-				|
-				<a href="https://vue-alpha-gray.vercel.app/" target="_blank" rel="noopener">Portfolio</a>
-			</p>
+			<CoverAddon thanks="short" order="note-first" />
 		</div>
 	</div>
 </template>
 
-<style lang="scss" scoped>
-.miovisionLetter {
-	max-width: 44rem;
-	line-height: 1.6;
-
-	p {
-		margin-bottom: 1rem;
-	}
-
-	.miovisionSignoff {
-		margin-top: 2rem;
-	}
-}
-</style>
