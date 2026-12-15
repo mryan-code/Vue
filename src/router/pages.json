@@ -306,5 +306,19 @@
 		},
 		"component": "../views/Phaidra.vue",
 		"props": true
+	},
+	{
+		"path": "/duckduckgo",
+		"name": "DuckDuckGo",
+		"meta": {
+			"page_id": "25",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "duckduckgo",
+			"location": 0
+		},
+		"component": "../views/DuckDuckGo.vue",
+		"props": true
 	}
 ]
