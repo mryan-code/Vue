@@ -362,5 +362,33 @@
 		},
 		"component": "../views/Ascend.vue",
 		"props": true
+	},
+	{
+		"path": "/drafttherecord",
+		"name": "DraftTheRecord",
+		"meta": {
+			"page_id": "29",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "drafttherecord",
+			"location": 0
+		},
+		"component": "../views/DraftTheRecord.vue",
+		"props": true
+	},
+	{
+		"path": "/resume-drafttherecord",
+		"name": "ResumeDraftTheRecord",
+		"meta": {
+			"page_id": "30",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "resume-drafttherecord",
+			"location": 0
+		},
+		"component": "../views/ResumeDraftTheRecord.vue",
+		"props": true
 	}
 ]
