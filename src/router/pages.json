@@ -502,5 +502,19 @@
         },
         "component": "../views/StreamCommerce.vue",
         "props": true
+    },
+    {
+        "path": "/trimble",
+        "name": "Trimble",
+        "meta": {
+            "page_id": "39",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "trimble",
+            "location": 0
+        },
+        "component": "../views/Trimble.vue",
+        "props": true
     }
 ]
