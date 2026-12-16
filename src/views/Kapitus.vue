@@ -1,0 +1,21 @@
+<script lang="ts" setup>
+import { useAppStore } from "@/store/app";
+import CoverAddon from "@/components/CoverAddon.vue";
+const appStore = useAppStore();
+</script>
+<template>
+	<div class="kapitusContainer">
+		<div class="pageTitle"><h1>Matt Ryan — Cover Letter for Kapitus</h1></div>
+		<div class="pageContent coverLetter">
+			<p>Dear Kapitus Team,</p>
+			<p><strong>TL;DR:</strong></p>
+			<p>Senior full-stack engineer, 12+ years, and legacy PHP modernization is a story I have actually lived. At P4P, in the moving industry, I worked in a legacy PHP system (5.3-era code), built a separate PHP 7 bridge server so the old software could use modern APIs, and integrated countless third-party services without breaking the workflows the business ran on. Since then: eCustom, legal sector, frontend and API architecture for a real-time telecom platform with 2FA/JWT authentication built from scratch; AWS in production (ECS, S3, RDS, EC2); MySQL and PostgreSQL schema design and migrations. Based in St. Catharines, Ontario, fully remote, available to start right away. Salary expectation: 170,000 CAD, as discussed with Jagadeesh at ActiveSoft. Honest gaps plainly: CakePHP specifically, MS SQL Server/NoSQL depth, and Lambda is familiar rather than deep — details below.</p>
+			<p><strong>Full Version:</strong></p>
+			<p>The shape of this role — take ownership of a critical business application, troubleshoot and modernize a legacy PHP system, lead version and framework upgrades, keep it reliable during business hours — is work I know from the inside. At P4P the core system was legacy PHP, and modernizing around it without stopping the business was the job: a separate PHP 7 cURL bridge server so the old codebase could talk to modern APIs like Twilio (voice there ran on SIP directly; Twilio was for phone-line testing and SMS/MMS), countless third-party API integrations, Selenium testing, and Python I taught myself when the work needed it. That is the discipline legacy modernization actually requires: understand what the old code protects, change it in small verified steps, never break the people who depend on it daily.</p>
+			<p>At eCustom, in the legal sector, I owned frontend and API architecture for a real-time telecom platform — browser dialer, agent queues, live diagnostics over custom WebSockets — with 2FA and JWT authentication built from scratch, Git Flow introduced, and sensitive legal-sector data handled with least-privilege thinking. That is the secure, scalable architecture side of this role, and the code-review and mentoring habits come with it. Even earlier, I ran my own agency building client sites, design-focused, countless projects owned end to end, which is where the habit of understanding a workflow before rebuilding it comes from. Fintech lending would be a new domain; learning operational domains from the people who live them — legal, then moving — is a pattern I have repeated successfully.</p>
+			<p>On the stack: PHP is production-proven for me, including legacy versions and upgrade paths; MySQL and PostgreSQL with schema design, migrations, and performance work; AWS ECS, S3, RDS, and EC2 in production, Docker, CI/CD kept boring and reliable; REST APIs throughout; Jest/Cypress/Playwright testing. I also direct AI agents daily with Grok Build (Cursor) and Claude and run a self-hosted local LLM system, which collapses ramp-up on unfamiliar codebases — reading a legacy system fast is exactly where that pays off.</p>
+			<p>The gaps, plainly. CakePHP: I have not shipped CakePHP in production; my PHP framework experience is minimal Symfony plus years of framework-free legacy PHP. CakePHP&#x27;s conventions are learnable in weeks for a senior PHP engineer, and I would rather say that honestly than claim it. MS SQL Server and NoSQL: my relational depth is MySQL/PostgreSQL (Redis at Equate Media is my NoSQL-adjacent experience); SQL fundamentals transfer, platform trivia is what I would be learning. Lambda: familiar with the model, my AWS depth is ECS/S3/RDS/EC2 rather than serverless-first. None of these are the core of the job — legacy PHP ownership, modernization judgment, and reliability are, and those are proven.</p>
+			<CoverAddon />
+		</div>
+	</div>
+</template>

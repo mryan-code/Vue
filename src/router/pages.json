@@ -516,5 +516,19 @@
         },
         "component": "../views/Trimble.vue",
         "props": true
+    },
+    {
+        "path": "/kapitus",
+        "name": "Kapitus",
+        "meta": {
+            "page_id": "40",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "kapitus",
+            "location": 0
+        },
+        "component": "../views/Kapitus.vue",
+        "props": true
     }
 ]
