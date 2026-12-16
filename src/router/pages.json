@@ -1,478 +1,492 @@
 [
-	{
-		"path": "/",
-		"name": "Home",
-		"meta": {
-			"page_id": "2",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "home",
-			"location": 1
-		},
-		"component": "../views/Home.vue",
-		"props": true
-	},
-	{
-		"path": "/error",
-		"name": "Error",
-		"meta": {
-			"page_id": "4",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 0,
-			"slug": "error",
-			"location": 0
-		},
-		"component": "../views/Error.vue",
-		"props": true
-	},
-	{
-		"path": "/portfolio",
-		"name": "Portfolio",
-		"meta": {
-			"page_id": "5",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "portfolio",
-			"location": 1
-		},
-		"component": "../views/Portfolio.vue",
-		"props": true
-	},
-	{
-		"path": "/visual-resume",
-		"name": "Visual Resume",
-		"meta": {
-			"page_id": "7",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "visual-resume",
-			"location": 1
-		},
-		"component": "../views/WebDev.vue",
-		"props": true
-	},
-	{
-		"path": "/osint",
-		"name": "OSINT",
-		"meta": {
-			"page_id": "6",
-			"auth_required": 1,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "osint",
-			"location": 1
-		},
-		"component": "../views/OSINT.vue",
-		"props": true
-	},
-	{
-		"path": "/ai",
-		"name": "AI",
-		"meta": {
-			"page_id": "8",
-			"auth_required": 1,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "ai",
-			"location": 1
-		},
-		"component": "../views/AI.vue",
-		"props": true
-	},
-	{
-		"path": "/disco",
-		"name": "Disco",
-		"meta": {
-			"page_id": "9",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "disco",
-			"location": 0
-		},
-		"component": "../views/Disco.vue",
-		"props": true
-	},
-	{
-		"path": "/godaddy-luma",
-		"name": "GoDaddy Luma",
-		"meta": {
-			"page_id": "10",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "godaddy-luma",
-			"location": 0
-		},
-		"component": "../views/GodaddyLuma.vue",
-		"props": true
-	},
-	{
-		"path": "/resume",
-		"name": "Resume",
-		"meta": {
-			"page_id": "11",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "resume",
-			"location": 1
-		},
-		"component": "../views/Resume.vue",
-		"props": true
-	},
-	{
-		"path": "/orchid",
-		"name": "Orchid",
-		"meta": {
-			"page_id": "12",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "orchid",
-			"location": 0
-		},
-		"component": "../views/Orchid.vue",
-		"props": true
-	},
-	{
-		"path": "/canals",
-		"name": "Canals",
-		"meta": {
-			"page_id": "13",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "canals",
-			"location": 0
-		},
-		"component": "../views/Canals.vue",
-		"props": true
-	},
-	{
-		"path": "/creatoriq",
-		"name": "CreatorIQ",
-		"meta": {
-			"page_id": "14",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "creatoriq",
-			"location": 0
-		},
-		"component": "../views/CreatorIQ.vue",
-		"props": true
-	},
-	{
-		"path": "/miovision",
-		"name": "Miovision",
-		"meta": {
-			"page_id": "15",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "miovision",
-			"location": 0
-		},
-		"component": "../views/Miovision.vue",
-		"props": true
-	},
-	{
-		"path": "/charts",
-		"name": "Data Viz",
-		"meta": {
-			"page_id": "16",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "charts",
-			"location": 0
-		},
-		"component": "../views/Charts.vue",
-		"props": true
-	},
-	{
-		"path": "/lists",
-		"name": "Dynamic Lists",
-		"meta": {
-			"page_id": "17",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "lists",
-			"location": 0
-		},
-		"component": "../views/Lists.vue",
-		"props": true
-	},
-	{
-		"path": "/schedule",
-		"name": "Schedule",
-		"meta": {
-			"page_id": "18",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "schedule",
-			"location": 0
-		},
-		"component": "../views/Schedule.vue",
-		"props": true
-	},
-	{
-		"path": "/privacy",
-		"name": "Privacy Policy",
-		"meta": {
-			"page_id": "19",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "privacy",
-			"location": 0
-		},
-		"component": "../views/Privacy.vue",
-		"props": true
-	},
-	{
-		"path": "/terms",
-		"name": "Terms and Conditions",
-		"meta": {
-			"page_id": "20",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "terms",
-			"location": 0
-		},
-		"component": "../views/Terms.vue",
-		"props": true
-	},
-	{
-		"path": "/everpro",
-		"name": "EverPro",
-		"meta": {
-			"page_id": "21",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "everpro",
-			"location": 0
-		},
-		"component": "../views/EverPro.vue",
-		"props": true
-	},
-	{
-		"path": "/fullscript",
-		"name": "Fullscript",
-		"meta": {
-			"page_id": "22",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "fullscript",
-			"location": 0
-		},
-		"component": "../views/Fullscript.vue",
-		"props": true
-	},
-	{
-		"path": "/saillent",
-		"name": "SAILLENT",
-		"meta": {
-			"page_id": "23",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "saillent",
-			"location": 0
-		},
-		"component": "../views/Saillent.vue",
-		"props": true
-	},
-	{
-		"path": "/phaidra",
-		"name": "Phaidra",
-		"meta": {
-			"page_id": "24",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "phaidra",
-			"location": 0
-		},
-		"component": "../views/Phaidra.vue",
-		"props": true
-	},
-	{
-		"path": "/duckduckgo",
-		"name": "DuckDuckGo",
-		"meta": {
-			"page_id": "25",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "duckduckgo",
-			"location": 0
-		},
-		"component": "../views/DuckDuckGo.vue",
-		"props": true
-	},
-	{
-		"path": "/mte-logistix",
-		"name": "MteLogistix",
-		"meta": {
-			"page_id": "26",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "mte-logistix",
-			"location": 0
-		},
-		"component": "../views/MteLogistix.vue",
-		"props": true
-	},
-	{
-		"path": "/xsolla",
-		"name": "Xsolla",
-		"meta": {
-			"page_id": "27",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "xsolla",
-			"location": 0
-		},
-		"component": "../views/Xsolla.vue",
-		"props": true
-	},
-	{
-		"path": "/ascend",
-		"name": "Ascend",
-		"meta": {
-			"page_id": "28",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "ascend",
-			"location": 0
-		},
-		"component": "../views/Ascend.vue",
-		"props": true
-	},
-	{
-		"path": "/drafttherecord",
-		"name": "DraftTheRecord",
-		"meta": {
-			"page_id": "29",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "drafttherecord",
-			"location": 0
-		},
-		"component": "../views/DraftTheRecord.vue",
-		"props": true
-	},
-	{
-		"path": "/resume-drafttherecord",
-		"name": "ResumeDraftTheRecord",
-		"meta": {
-			"page_id": "30",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "resume-drafttherecord",
-			"location": 0
-		},
-		"component": "../views/ResumeDraftTheRecord.vue",
-		"props": true
-	},
-	{
-		"path": "/insightrx",
-		"name": "InsightRX",
-		"meta": {
-			"page_id": "31",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "insightrx",
-			"location": 0
-		},
-		"component": "../views/InsightRX.vue",
-		"props": true
-	},
-	{
-		"path": "/sureel",
-		"name": "Sureel",
-		"meta": {
-			"page_id": "32",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "sureel",
-			"location": 0
-		},
-		"component": "../views/Sureel.vue",
-		"props": true
-	},
-	{
-		"path": "/thoughtexchange",
-		"name": "ThoughtExchange",
-		"meta": {
-			"page_id": "33",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "thoughtexchange",
-			"location": 0
-		},
-		"component": "../views/ThoughtExchange.vue",
-		"props": true
-	},
-	{
-		"path": "/gitlaw",
-		"name": "GitLaw",
-		"meta": {
-			"page_id": "34",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "gitlaw",
-			"location": 0
-		},
-		"component": "../views/GitLaw.vue",
-		"props": true
-	},
-	{
-		"path": "/synthires",
-		"name": "Synthires",
-		"meta": {
-			"page_id": "35",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "synthires",
-			"location": 0
-		},
-		"component": "../views/Synthires.vue",
-		"props": true
-	},
-	{
-		"path": "/searchvelocity",
-		"name": "SearchVelocity",
-		"meta": {
-			"page_id": "36",
-			"auth_required": 3,
-			"icon": null,
-			"auth_level": 3,
-			"slug": "searchvelocity",
-			"location": 0
-		},
-		"component": "../views/SearchVelocity.vue",
-		"props": true
-	}
+    {
+        "path": "/",
+        "name": "Home",
+        "meta": {
+            "page_id": "2",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "home",
+            "location": 1
+        },
+        "component": "../views/Home.vue",
+        "props": true
+    },
+    {
+        "path": "/error",
+        "name": "Error",
+        "meta": {
+            "page_id": "4",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 0,
+            "slug": "error",
+            "location": 0
+        },
+        "component": "../views/Error.vue",
+        "props": true
+    },
+    {
+        "path": "/portfolio",
+        "name": "Portfolio",
+        "meta": {
+            "page_id": "5",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "portfolio",
+            "location": 1
+        },
+        "component": "../views/Portfolio.vue",
+        "props": true
+    },
+    {
+        "path": "/visual-resume",
+        "name": "Visual Resume",
+        "meta": {
+            "page_id": "7",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "visual-resume",
+            "location": 1
+        },
+        "component": "../views/WebDev.vue",
+        "props": true
+    },
+    {
+        "path": "/osint",
+        "name": "OSINT",
+        "meta": {
+            "page_id": "6",
+            "auth_required": 1,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "osint",
+            "location": 1
+        },
+        "component": "../views/OSINT.vue",
+        "props": true
+    },
+    {
+        "path": "/ai",
+        "name": "AI",
+        "meta": {
+            "page_id": "8",
+            "auth_required": 1,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "ai",
+            "location": 1
+        },
+        "component": "../views/AI.vue",
+        "props": true
+    },
+    {
+        "path": "/disco",
+        "name": "Disco",
+        "meta": {
+            "page_id": "9",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "disco",
+            "location": 0
+        },
+        "component": "../views/Disco.vue",
+        "props": true
+    },
+    {
+        "path": "/godaddy-luma",
+        "name": "GoDaddy Luma",
+        "meta": {
+            "page_id": "10",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "godaddy-luma",
+            "location": 0
+        },
+        "component": "../views/GodaddyLuma.vue",
+        "props": true
+    },
+    {
+        "path": "/resume",
+        "name": "Resume",
+        "meta": {
+            "page_id": "11",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "resume",
+            "location": 1
+        },
+        "component": "../views/Resume.vue",
+        "props": true
+    },
+    {
+        "path": "/orchid",
+        "name": "Orchid",
+        "meta": {
+            "page_id": "12",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "orchid",
+            "location": 0
+        },
+        "component": "../views/Orchid.vue",
+        "props": true
+    },
+    {
+        "path": "/canals",
+        "name": "Canals",
+        "meta": {
+            "page_id": "13",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "canals",
+            "location": 0
+        },
+        "component": "../views/Canals.vue",
+        "props": true
+    },
+    {
+        "path": "/creatoriq",
+        "name": "CreatorIQ",
+        "meta": {
+            "page_id": "14",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "creatoriq",
+            "location": 0
+        },
+        "component": "../views/CreatorIQ.vue",
+        "props": true
+    },
+    {
+        "path": "/miovision",
+        "name": "Miovision",
+        "meta": {
+            "page_id": "15",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "miovision",
+            "location": 0
+        },
+        "component": "../views/Miovision.vue",
+        "props": true
+    },
+    {
+        "path": "/charts",
+        "name": "Data Viz",
+        "meta": {
+            "page_id": "16",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "charts",
+            "location": 0
+        },
+        "component": "../views/Charts.vue",
+        "props": true
+    },
+    {
+        "path": "/lists",
+        "name": "Dynamic Lists",
+        "meta": {
+            "page_id": "17",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "lists",
+            "location": 0
+        },
+        "component": "../views/Lists.vue",
+        "props": true
+    },
+    {
+        "path": "/schedule",
+        "name": "Schedule",
+        "meta": {
+            "page_id": "18",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "schedule",
+            "location": 0
+        },
+        "component": "../views/Schedule.vue",
+        "props": true
+    },
+    {
+        "path": "/privacy",
+        "name": "Privacy Policy",
+        "meta": {
+            "page_id": "19",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "privacy",
+            "location": 0
+        },
+        "component": "../views/Privacy.vue",
+        "props": true
+    },
+    {
+        "path": "/terms",
+        "name": "Terms and Conditions",
+        "meta": {
+            "page_id": "20",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "terms",
+            "location": 0
+        },
+        "component": "../views/Terms.vue",
+        "props": true
+    },
+    {
+        "path": "/everpro",
+        "name": "EverPro",
+        "meta": {
+            "page_id": "21",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "everpro",
+            "location": 0
+        },
+        "component": "../views/EverPro.vue",
+        "props": true
+    },
+    {
+        "path": "/fullscript",
+        "name": "Fullscript",
+        "meta": {
+            "page_id": "22",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "fullscript",
+            "location": 0
+        },
+        "component": "../views/Fullscript.vue",
+        "props": true
+    },
+    {
+        "path": "/saillent",
+        "name": "SAILLENT",
+        "meta": {
+            "page_id": "23",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "saillent",
+            "location": 0
+        },
+        "component": "../views/Saillent.vue",
+        "props": true
+    },
+    {
+        "path": "/phaidra",
+        "name": "Phaidra",
+        "meta": {
+            "page_id": "24",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "phaidra",
+            "location": 0
+        },
+        "component": "../views/Phaidra.vue",
+        "props": true
+    },
+    {
+        "path": "/duckduckgo",
+        "name": "DuckDuckGo",
+        "meta": {
+            "page_id": "25",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "duckduckgo",
+            "location": 0
+        },
+        "component": "../views/DuckDuckGo.vue",
+        "props": true
+    },
+    {
+        "path": "/mte-logistix",
+        "name": "MteLogistix",
+        "meta": {
+            "page_id": "26",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "mte-logistix",
+            "location": 0
+        },
+        "component": "../views/MteLogistix.vue",
+        "props": true
+    },
+    {
+        "path": "/xsolla",
+        "name": "Xsolla",
+        "meta": {
+            "page_id": "27",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "xsolla",
+            "location": 0
+        },
+        "component": "../views/Xsolla.vue",
+        "props": true
+    },
+    {
+        "path": "/ascend",
+        "name": "Ascend",
+        "meta": {
+            "page_id": "28",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "ascend",
+            "location": 0
+        },
+        "component": "../views/Ascend.vue",
+        "props": true
+    },
+    {
+        "path": "/drafttherecord",
+        "name": "DraftTheRecord",
+        "meta": {
+            "page_id": "29",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "drafttherecord",
+            "location": 0
+        },
+        "component": "../views/DraftTheRecord.vue",
+        "props": true
+    },
+    {
+        "path": "/resume-drafttherecord",
+        "name": "ResumeDraftTheRecord",
+        "meta": {
+            "page_id": "30",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "resume-drafttherecord",
+            "location": 0
+        },
+        "component": "../views/ResumeDraftTheRecord.vue",
+        "props": true
+    },
+    {
+        "path": "/insightrx",
+        "name": "InsightRX",
+        "meta": {
+            "page_id": "31",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "insightrx",
+            "location": 0
+        },
+        "component": "../views/InsightRX.vue",
+        "props": true
+    },
+    {
+        "path": "/sureel",
+        "name": "Sureel",
+        "meta": {
+            "page_id": "32",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "sureel",
+            "location": 0
+        },
+        "component": "../views/Sureel.vue",
+        "props": true
+    },
+    {
+        "path": "/thoughtexchange",
+        "name": "ThoughtExchange",
+        "meta": {
+            "page_id": "33",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "thoughtexchange",
+            "location": 0
+        },
+        "component": "../views/ThoughtExchange.vue",
+        "props": true
+    },
+    {
+        "path": "/gitlaw",
+        "name": "GitLaw",
+        "meta": {
+            "page_id": "34",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "gitlaw",
+            "location": 0
+        },
+        "component": "../views/GitLaw.vue",
+        "props": true
+    },
+    {
+        "path": "/synthires",
+        "name": "Synthires",
+        "meta": {
+            "page_id": "35",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "synthires",
+            "location": 0
+        },
+        "component": "../views/Synthires.vue",
+        "props": true
+    },
+    {
+        "path": "/searchvelocity",
+        "name": "SearchVelocity",
+        "meta": {
+            "page_id": "36",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "searchvelocity",
+            "location": 0
+        },
+        "component": "../views/SearchVelocity.vue",
+        "props": true
+    },
+    {
+        "path": "/acquill",
+        "name": "Acquill",
+        "meta": {
+            "page_id": "37",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "acquill",
+            "location": 0
+        },
+        "component": "../views/Acquill.vue",
+        "props": true
+    }
 ]

@@ -1,0 +1,21 @@
+<script lang="ts" setup>
+import { useAppStore } from "@/store/app";
+import CoverAddon from "@/components/CoverAddon.vue";
+const appStore = useAppStore();
+</script>
+<template>
+	<div class="acquillContainer">
+		<div class="pageTitle"><h1>Matt Ryan — Cover Letter for Acquill</h1></div>
+		<div class="pageContent coverLetter">
+			<p>Dear Acquill Team,</p>
+			<p><strong>TL;DR:</strong></p>
+			<p>Senior full-stack engineer, 12+ years, and your deliberately small stack is the one I already live in — Node and Express, React with Vite and TypeScript, relational databases with schema design and migrations, REST APIs throughout. I&#x27;ve built authentication from scratch (2FA and JWT), handled sensitive legal-sector data with careful access control, integrated countless third-party APIs including OAuth-style flows, and I direct AI agents daily while running a self-hosted local LLM system — so an AI agent product that relays tasks between agents and a person&#x27;s desktop is territory I understand from the inside. Based in St. Catharines, Ontario, fully remote, and I&#x27;m applying for the full-time role. Salary expectation: US$155,000, the middle of your band.</p>
+			<p><strong>Full Version:</strong></p>
+			<p>The shape of this job — own large parts of the service end to end, from database schema to the pixels people click, in a small team that talks directly to its users — is the pattern of my career. At eCustom, in the legal sector, I built the frontend and API architecture for a real-time telecom platform: browser dialer, agent queues, live diagnostics over custom WebSockets, with 2FA and JWT authentication built from scratch and Git Flow introduced. Legal data meant least-privilege thinking and careful logging were not abstractions. At P4P, in the moving industry, I worked across countless third-party API integrations and built a separate PHP 7 bridge server so a legacy system could use modern APIs; voice there ran on SIP directly, with Twilio only for phone-line testing and SMS/MMS. Even earlier, I ran my own agency building client sites — design-focused, countless projects owned from first conversation through launch — which is where the clean, accessible interface instinct and the habit of understanding a workflow before building for it come from. I went to school for design, Niagara College New Media Web Design, and treat WCAG accessibility as crucial to a quality app.</p>
+			<p>The stack matches line for line. Node and Express services, React and Vue in production with Vite builds, TypeScript and JavaScript as core languages, MySQL and PostgreSQL with schema design and migrations, REST APIs everywhere, Jest/Cypress/Playwright tests that catch real regressions, Docker and AWS in production, deploys kept boring. Stripe-style billing and OAuth integrations with large platforms are familiar integration shapes from years of API work — Google and Microsoft Calendar, HubSpot, Shopify, SendGrid among them. On the AI side, this is not a buzzword for me: I oversee multiple AI agents performing tasks daily with Grok Build (Cursor) and Claude, I integrated the ChatGPT API at P4P, and I run a self-hosted local LLM system — chat, vision, voice — with an Express backend and user authentication. An agent that works in Excel, QuickBooks, and tax software while a person reviews its plan, with every figure sourced, is exactly the kind of human-in-the-loop system I find worth building carefully.</p>
+			<p>Two honest notes. SQLite on Fly.io would be new production territory for me — my relational depth is MySQL and PostgreSQL, and the fundamentals transfer directly; a deliberately small stack is something I&#x27;d protect, not fight. And accounting is a domain I&#x27;d learn from your accountants, the same way I learned legal and moving workflows from the people who lived them.</p>
+			<p>At the end of the day: a senior full-stack engineer who owns features from idea to production, keeps client data safe, writes clear async updates, and ships. Fully remote from Canada, available to start right away, and looking for full-time. I would welcome the chance to talk through past work and the decisions behind it.</p>
+			<CoverAddon />
+		</div>
+	</div>
+</template>
