@@ -1,0 +1,22 @@
+<script lang="ts" setup>
+import { useAppStore } from "@/store/app";
+import CoverAddon from "@/components/CoverAddon.vue";
+const appStore = useAppStore();
+</script>
+<template>
+	<div class="streamcommerceContainer">
+		<div class="pageTitle"><h1>Matt Ryan — Cover Letter for Stream Commerce</h1></div>
+		<div class="pageContent coverLetter">
+			<p>Dear Stream Commerce Team,</p>
+			<p><strong>TL;DR:</strong></p>
+			<p>Senior front-end engineer, 12+ years, and client storefront work is where I started — I ran my own design-focused agency building client sites end to end, countless projects from first conversation through launch. I went to school for design (Niagara College, New Media Web Design), build from Figma into responsive, accessible interfaces, and treat WCAG as crucial to a quality app. Production stack: React and Vue with TypeScript and JavaScript, HTML5/CSS3/SCSS, Node and PHP behind it, REST APIs and webhooks throughout. Ecommerce depth is WooCommerce and WordPress — very familiar, custom themes and plugins, Gutenberg — plus Shopify among the APIs I&#x27;ve integrated. Honest note: Shopify Plus theme work (Online Store 2.0, Liquid, Checkout Extensibility) would be new production territory; the storefront fundamentals transfer directly. Based in St. Catharines, Ontario, remote-first fits. Salary expectation: 130,000.</p>
+			<p><strong>Full Version:</strong></p>
+			<p>The shape of this role — take designs and requirements from scoping through launch, work directly with clients, own front-end implementation end to end — is the pattern of my agency years. At MJR Solutions, design-focused, I owned countless client projects across multiple accounts: scoping, design, build, launch, and the live-site debugging after. Custom WordPress themes and plugins, extended core behaviour, WooCommerce storefronts, third-party scripts and integrations tamed in production. Client calls, ambiguous requirements clarified early, trade-offs explained plainly to non-technical stakeholders — that was the job, and it&#x27;s where the clean, accessible interface instinct comes from.</p>
+			<p>Since then the engineering has gone deeper. At eCustom, in the legal sector, I built the frontend and API architecture for a real-time telecom platform — browser dialer, agent queues, live diagnostics over custom WebSockets — React/Vue-class interfaces where layout, state, and edge cases had to be right because agents lived in them all day. At P4P, in the moving industry, I worked across countless third-party API integrations and built a separate PHP 7 bridge server so a legacy system could use modern APIs. Integrations with the wider stack — search, subscriptions, reviews, analytics, CMS, marketing platforms — are familiar shapes: Google and Microsoft Calendar, HubSpot, Shopify, SendGrid among the APIs I&#x27;ve shipped against. Git, CLI tooling, staging environments, clear pull requests, self-QA before anything reaches a client — standard practice, kept boring and reliable.</p>
+			<p>On the craft side: Figma to production is a strength, not a handoff. Design systems, reusable components, responsive layout across desktop, laptop, and mobile, cross-browser compatibility, performance kept in check. I also direct AI agents daily with Grok Build (Cursor) and Claude, run MCP workflows, and run a self-hosted local LLM system — AI coding tools with engineering judgment and code review habits is exactly how I already work.</p>
+			<p>The one gap, plainly: Shopify Plus depth. Liquid, Online Store 2.0 themes, Checkout Extensibility, Hydrogen — I haven&#x27;t shipped those in production. What I have shipped is years of ecommerce storefronts on WooCommerce, custom theme architecture, and Shopify API integration work. Programming is language-agnostic to a point, senior fundamentals transfer, and AI tooling collapses the ramp-up to weeks, not quarters — I teach myself new technology by building with it. What remains is platform trivia, and I&#x27;d learn it the same way I learned legal and moving workflows: from the people who live them.</p>
+			<p>At the end of the day: a senior front-end engineer who builds accessible storefronts from Figma, partners directly with clients, debugs live stores cleanly, and raises the bar in code review. Remote from St. Catharines, available to start right away. I would welcome the chance to talk through past work and the decisions behind it.</p>
+			<CoverAddon />
+		</div>
+	</div>
+</template>

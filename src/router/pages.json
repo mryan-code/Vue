@@ -488,5 +488,19 @@
         },
         "component": "../views/Acquill.vue",
         "props": true
+    },
+    {
+        "path": "/streamcommerce",
+        "name": "StreamCommerce",
+        "meta": {
+            "page_id": "38",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "streamcommerce",
+            "location": 0
+        },
+        "component": "../views/StreamCommerce.vue",
+        "props": true
     }
 ]
