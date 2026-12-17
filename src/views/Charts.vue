@@ -25,7 +25,7 @@ use([
 ]);
 
 // Aggregates from my own application log (counts only, no company names).
-// Submitted applications logged Nov 8 – Dec 11, 2026; roles screened Oct 12 – Dec 11, 2026.
+// Submitted applications logged Nov 8 – Dec 11, 2026; roles I screened Oct 12 – Dec 11, 2026.
 const weeks = ["Nov 2", "Nov 9", "Nov 16", "Nov 23", "Nov 30", "Dec 7"];
 const submittedPerWeek = [1, 3, 2, 10, 37, 10];
 const cumulativeSubmitted = [1, 4, 6, 16, 53, 63];
@@ -99,7 +99,7 @@ const screenedOption = computed(() => ({
 	yAxis: { type: "value", ...axisStyle.value },
 	series: [
 		{
-			name: "Roles screened",
+			name: "Roles I screened",
 			type: "line",
 			smooth: true,
 			data: screenedPerWeek,
@@ -165,7 +165,7 @@ const salaryOption = computed(() => ({
 			<p class="showcaseIntro">
 				Interactive charts built with Apache ECharts (vue-echarts), fed with real data from my
 				own job-search log — aggregated counts only, no company names. Submitted applications
-				logged Nov 8 – Dec 11, 2026; roles screened Oct 12 – Dec 11, 2026. Hover or tap any
+				logged Nov 8 – Dec 11, 2026; roles I screened Oct 12 – Dec 11, 2026. Hover or tap any
 				chart; everything resizes with the window.
 			</p>
 		</div>
@@ -175,7 +175,7 @@ const salaryOption = computed(() => ({
 				<VChart class="chart" :option="weeklyOption" autoresize />
 			</section>
 			<section class="chartCard chartWide">
-				<h2>Roles screened per week</h2>
+				<h2>Roles I screened per week</h2>
 				<VChart class="chart" :option="screenedOption" autoresize />
 			</section>
 			<section class="chartCard">
