@@ -396,7 +396,7 @@ onBeforeUnmount(() => {
 					<h2>Picture Puzzle</h2>
 				</div>
 				<div class="portfolioItemDescription">
-					<p>A picture puzzle game built with Vue.js and TypeScript.</p>
+					<p>A sliding picture puzzle built with Vue.js and TypeScript. Pick an image from the thumbnail selector, then set your difficulty with a 3×3, 6×6, or 9×9 grid. Logged-in users can upload their own image through the API to add it to the selector.</p>
 				</div>
 				<div class="portfolioItemContent">
 					<div id="picturePuzzleForm">
