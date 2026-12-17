@@ -247,9 +247,8 @@ onBeforeUnmount(() => window.removeEventListener("keydown", onKeydown));
 		<div class="pageTitle">
 			<h1 v-if="!embedded">Schedule</h1>
 			<p class="showcaseIntro">
-				Book a one-hour call with me. Pick a day, then a time — availability comes live from
-				my Google Calendar through my Express API, busy blocks only, never event details.
-				Times shown in America/Toronto.
+				Book a one-hour call with me. Pick a day, then a time. Times shown in
+				America/Toronto.
 			</p>
 		</div>
 
