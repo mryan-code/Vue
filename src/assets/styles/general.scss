@@ -2654,6 +2654,9 @@ textarea {
 	max-height: 200px;
 }
 
+.portfolioItem {
+	margin-bottom: var(--padding);
+}
 .portfolioItemDescription {
 	max-width: 52rem;
 	line-height: 1.6;
