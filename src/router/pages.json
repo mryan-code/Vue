@@ -600,5 +600,19 @@
         },
         "component": "../views/Rbc.vue",
         "props": true
+    },
+    {
+        "path": "/fleetworthy",
+        "name": "Fleetworthy",
+        "meta": {
+            "page_id": "46",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "fleetworthy",
+            "location": 0
+        },
+        "component": "../views/Fleetworthy.vue",
+        "props": true
     }
 ]
