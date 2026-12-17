@@ -2654,6 +2654,11 @@ textarea {
 	max-height: 200px;
 }
 
+.portfolioItemDescription {
+	max-width: 52rem;
+	line-height: 1.6;
+}
+
 #picturePuzzleGridContainer {
 	margin-top: var(--padding);
 	position: relative;
