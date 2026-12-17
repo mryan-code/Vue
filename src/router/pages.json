@@ -572,5 +572,19 @@
         },
         "component": "../views/Upsun.vue",
         "props": true
+    },
+    {
+        "path": "/kalepa",
+        "name": "Kalepa",
+        "meta": {
+            "page_id": "44",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "kalepa",
+            "location": 0
+        },
+        "component": "../views/Kalepa.vue",
+        "props": true
     }
 ]
