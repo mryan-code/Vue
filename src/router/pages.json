@@ -544,5 +544,19 @@
         },
         "component": "../views/ClassDojo.vue",
         "props": true
+    },
+    {
+        "path": "/pearson",
+        "name": "Pearson",
+        "meta": {
+            "page_id": "42",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "pearson",
+            "location": 0
+        },
+        "component": "../views/Pearson.vue",
+        "props": true
     }
 ]
