@@ -614,5 +614,19 @@
         },
         "component": "../views/Fleetworthy.vue",
         "props": true
+    },
+    {
+        "path": "/mongodb",
+        "name": "MongoDB",
+        "meta": {
+            "page_id": "47",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "mongodb",
+            "location": 0
+        },
+        "component": "../views/Mongodb.vue",
+        "props": true
     }
 ]
