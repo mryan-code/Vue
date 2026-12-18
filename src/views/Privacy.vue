@@ -18,27 +18,7 @@ const appStore = useAppStore();
 				<a href="mailto:coded.cortex@gmail.com">coded.cortex@gmail.com</a>.
 			</p>
 
-			<h2>Scheduling</h2>
-			<p>
-				The <router-link to="/schedule">Schedule</router-link> page lets you book a call with
-				me. Booking collects your name, your email address, and the reason for the meeting
-				you provide. That information is used to create a Google Calendar event and send you
-				a calendar invite — nothing else. It is not added to any mailing list, sold, or
-				shared with anyone.
-			</p>
-			<p>
-				When the page checks my availability, it reads free/busy times only from a
-				dedicated calendar. Visitors see which time slots are taken; no event titles,
-				descriptions, attendees, or other calendar details are ever exposed.
-			</p>
 
-			<h2>Google user data</h2>
-			<p>
-				The site's backend accesses Google Calendar through OAuth, solely to read free/busy
-				availability and to create booking events on my own calendar. No Google user data
-				is sold, shared with third parties, or used for advertising. Access can be revoked
-				at any time in Google Account settings, under third-party access.
-			</p>
 
 			<h2>Dynamic Lists</h2>
 			<p>

@@ -24,14 +24,6 @@ const appStore = useAppStore();
 				change or be removed at any time without notice.
 			</p>
 
-			<h2>Scheduling</h2>
-			<p>
-				The <router-link to="/schedule">Schedule</router-link> page lets you request a call.
-				A booking is a request, not a guarantee: either party may confirm, reschedule, or
-				cancel it, and availability shown on the page is not guaranteed until the meeting
-				is confirmed. Please use a real name and a working email address so the calendar
-				invite reaches you.
-			</p>
 
 			<h2>Demos provided as-is</h2>
 			<p>

@@ -9,7 +9,6 @@ import moment from "moment-timezone";
 import { VueDraggable as draggable } from "vue-draggable-plus";
 import Charts from "@/views/Charts.vue";
 import Lists from "@/views/Lists.vue";
-import Schedule from "@/views/Schedule.vue";
 // Deprecated: node-canvas is a Node native binding. Puzzle tiles are sliced with the browser HTML5 canvas instead.
 // import { createCanvas, loadImage } from "canvas";
 
@@ -513,14 +512,6 @@ onBeforeUnmount(() => {
 				</div>
 				<div class="portfolioItemContent">
 					<Lists embedded />
-				</div>
-			</div>
-			<div class="portfolioItem">
-				<div class="portfolioItemTitle">
-					<h2>Schedule</h2>
-				</div>
-				<div class="portfolioItemContent">
-					<Schedule embedded />
 				</div>
 			</div>
 		</div>
