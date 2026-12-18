@@ -720,6 +720,10 @@ class API {
 		this.returnResponse = await this.apiRequest("GET", "/get-picture-puzzle-image", requestParams);
 		return this.returnResponse;
 	};
+	getDataViz = async (): Promise<types.KeyValue> => {
+		this.returnResponse = await this.apiRequest("GET", "/get-data-viz", {});
+		return this.returnResponse;
+	};
 }
 
 export default API;
