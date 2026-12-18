@@ -670,5 +670,19 @@
         },
         "component": "../views/FinniHealth.vue",
         "props": true
+    },
+    {
+        "path": "/hcltech",
+        "name": "HclTech",
+        "meta": {
+            "page_id": "51",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "hcltech",
+            "location": 0
+        },
+        "component": "../views/HclTech.vue",
+        "props": true
     }
 ]
