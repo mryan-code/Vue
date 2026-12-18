@@ -519,9 +519,6 @@ onBeforeUnmount(() => {
 				<div class="portfolioItemTitle">
 					<h2>Schedule</h2>
 				</div>
-				<div class="portfolioItemDescription">
-					<p>Book a one-hour call — live availability from my Google Calendar through my Express API.</p>
-				</div>
 				<div class="portfolioItemContent">
 					<Schedule embedded />
 				</div>
