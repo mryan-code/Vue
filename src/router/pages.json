@@ -712,5 +712,19 @@
         },
         "component": "../views/Orderful.vue",
         "props": true
+    },
+    {
+        "path": "/quantro",
+        "name": "Quantro",
+        "meta": {
+            "page_id": "54",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "quantro",
+            "location": 0
+        },
+        "component": "../views/Quantro.vue",
+        "props": true
     }
 ]
