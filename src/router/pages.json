@@ -726,5 +726,19 @@
         },
         "component": "../views/Quantro.vue",
         "props": true
+    },
+    {
+        "path": "/bree",
+        "name": "Bree",
+        "meta": {
+            "page_id": "55",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "bree",
+            "location": 0
+        },
+        "component": "../views/Bree.vue",
+        "props": true
     }
 ]
