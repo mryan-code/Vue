@@ -684,5 +684,19 @@
         },
         "component": "../views/HclTech.vue",
         "props": true
+    },
+    {
+        "path": "/perdiem",
+        "name": "PerDiem",
+        "meta": {
+            "page_id": "52",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "perdiem",
+            "location": 0
+        },
+        "component": "../views/PerDiem.vue",
+        "props": true
     }
 ]
