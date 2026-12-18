@@ -726,5 +726,19 @@
         },
         "component": "../views/Bree.vue",
         "props": true
+    },
+    {
+        "path": "/velora",
+        "name": "Velora",
+        "meta": {
+            "page_id": "56",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "velora",
+            "location": 0
+        },
+        "component": "../views/Velora.vue",
+        "props": true
     }
 ]
