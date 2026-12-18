@@ -642,5 +642,19 @@
         },
         "component": "../views/PushOperations.vue",
         "props": true
+    },
+    {
+        "path": "/atomicinvest",
+        "name": "AtomicInvest",
+        "meta": {
+            "page_id": "49",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "atomicinvest",
+            "location": 0
+        },
+        "component": "../views/AtomicInvest.vue",
+        "props": true
     }
 ]
