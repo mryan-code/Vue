@@ -628,5 +628,19 @@
         },
         "component": "../views/Mongodb.vue",
         "props": true
+    },
+    {
+        "path": "/pushoperations",
+        "name": "PushOperations",
+        "meta": {
+            "page_id": "48",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "pushoperations",
+            "location": 0
+        },
+        "component": "../views/PushOperations.vue",
+        "props": true
     }
 ]
