@@ -698,5 +698,19 @@
         },
         "component": "../views/PerDiem.vue",
         "props": true
+    },
+    {
+        "path": "/orderful",
+        "name": "Orderful",
+        "meta": {
+            "page_id": "53",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "orderful",
+            "location": 0
+        },
+        "component": "../views/Orderful.vue",
+        "props": true
     }
 ]
