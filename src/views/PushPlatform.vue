@@ -2,7 +2,7 @@
 import CoverAddon from "@/components/CoverAddon.vue";
 </script>
 <template>
-	<div class="pushoperationsContainer">
+	<div class="pushPlatformContainer">
 		<div class="pageTitle"><h1>Matt Ryan — Cover Letter for Push Operations</h1></div>
 		<div class="pageContent coverLetter">
 			<p>Dear Push Operations Team,</p>

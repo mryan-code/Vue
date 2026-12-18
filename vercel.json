@@ -1,4 +1,11 @@
 {
+	"redirects": [
+		{
+			"source": "/pushoperations",
+			"destination": "/push-platform",
+			"permanent": false
+		}
+	],
 	"rewrites": [
 		{
 			"source": "/(.*)",

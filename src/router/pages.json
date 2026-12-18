@@ -630,17 +630,17 @@
         "props": true
     },
     {
-        "path": "/pushoperations",
-        "name": "PushOperations",
+        "path": "/push-platform",
+        "name": "PushPlatform",
         "meta": {
             "page_id": "48",
             "auth_required": 3,
             "icon": null,
             "auth_level": 3,
-            "slug": "pushoperations",
+            "slug": "push-platform",
             "location": 0
         },
-        "component": "../views/PushOperations.vue",
+        "component": "../views/PushPlatform.vue",
         "props": true
     },
     {
