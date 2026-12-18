@@ -656,5 +656,19 @@
         },
         "component": "../views/AtomicInvest.vue",
         "props": true
+    },
+    {
+        "path": "/finnihealth",
+        "name": "FinniHealth",
+        "meta": {
+            "page_id": "50",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "finnihealth",
+            "location": 0
+        },
+        "component": "../views/FinniHealth.vue",
+        "props": true
     }
 ]
