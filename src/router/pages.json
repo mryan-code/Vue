@@ -754,5 +754,19 @@
         },
         "component": "../views/ThumbtackDesignSystems.vue",
         "props": true
+        },
+    {
+        "path": "/resend",
+        "name": "Resend",
+        "meta": {
+            "page_id": "58",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "resend",
+            "location": 0
+        },
+        "component": "../views/Resend.vue",
+        "props": true
     }
 ]
