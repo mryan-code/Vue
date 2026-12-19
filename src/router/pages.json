@@ -740,5 +740,19 @@
         },
         "component": "../views/Velora.vue",
         "props": true
+    },
+    {
+        "path": "/thumbtack-design-systems",
+        "name": "ThumbtackDesignSystems",
+        "meta": {
+            "page_id": "57",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "thumbtack-design-systems",
+            "location": 0
+        },
+        "component": "../views/ThumbtackDesignSystems.vue",
+        "props": true
     }
 ]
