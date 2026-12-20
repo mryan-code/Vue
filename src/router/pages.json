@@ -796,5 +796,19 @@
         },
         "component": "../views/MattermostGTM.vue",
         "props": true
+    },
+    {
+        "path": "/cointracker",
+        "name": "CoinTracker",
+        "meta": {
+            "page_id": "61",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "cointracker",
+            "location": 0
+        },
+        "component": "../views/CoinTracker.vue",
+        "props": true
     }
 ]
