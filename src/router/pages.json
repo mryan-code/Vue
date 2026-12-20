@@ -782,5 +782,19 @@
         },
         "component": "../views/Superhuman.vue",
         "props": true
+    },
+    {
+        "path": "/mattermost-gtm",
+        "name": "MattermostGTM",
+        "meta": {
+            "page_id": "60",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "mattermost-gtm",
+            "location": 0
+        },
+        "component": "../views/MattermostGTM.vue",
+        "props": true
     }
 ]
