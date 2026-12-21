@@ -2,7 +2,7 @@
 import CoverAddon from "@/components/CoverAddon.vue";
 </script>
 <template>
-	<div class="gitlabContainer">
+	<div class="gitlabDuoContainer">
 		<div class="pageTitle"><h1>Matt Ryan — Cover Letter for GitLab</h1></div>
 		<div class="pageContent coverLetter">
 			<p>Dear GitLab Team,</p>

@@ -938,17 +938,17 @@
         "props": true
     },
     {
-        "path": "/gitlab",
-        "name": "Gitlab",
+        "path": "/gitlab-duo",
+        "name": "GitlabDuo",
         "meta": {
             "page_id": "71",
             "auth_required": 3,
             "icon": null,
             "auth_level": 3,
-            "slug": "gitlab",
+            "slug": "gitlab-duo",
             "location": 0
         },
-        "component": "../views/Gitlab.vue",
+        "component": "../views/GitlabDuo.vue",
         "props": true
     }
 ]
