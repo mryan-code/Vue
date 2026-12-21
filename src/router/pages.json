@@ -810,5 +810,19 @@
         },
         "component": "../views/CoinTracker.vue",
         "props": true
+    },
+    {
+        "path": "/cassi",
+        "name": "Cassi",
+        "meta": {
+            "page_id": "62",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "cassi",
+            "location": 0
+        },
+        "component": "../views/Cassi.vue",
+        "props": true
     }
 ]
