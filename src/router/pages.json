@@ -908,5 +908,19 @@
         },
         "component": "../views/Docebo.vue",
         "props": true
+    },
+    {
+        "path": "/titles",
+        "name": "Titles",
+        "meta": {
+            "page_id": "69",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "titles",
+            "location": 0
+        },
+        "component": "../views/Titles.vue",
+        "props": true
     }
 ]
