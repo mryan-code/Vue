@@ -922,7 +922,7 @@
         },
         "component": "../views/Titles.vue",
         "props": true
-        },
+    },
     {
         "path": "/voleon",
         "name": "Voleon",
@@ -935,6 +935,20 @@
             "location": 0
         },
         "component": "../views/Voleon.vue",
+        "props": true
+    },
+    {
+        "path": "/gitlab",
+        "name": "Gitlab",
+        "meta": {
+            "page_id": "71",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "gitlab",
+            "location": 0
+        },
+        "component": "../views/Gitlab.vue",
         "props": true
     }
 ]
