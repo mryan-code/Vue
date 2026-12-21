@@ -894,5 +894,19 @@
         },
         "component": "../views/Canonical.vue",
         "props": true
+    },
+    {
+        "path": "/docebo",
+        "name": "Docebo",
+        "meta": {
+            "page_id": "68",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "docebo",
+            "location": 0
+        },
+        "component": "../views/Docebo.vue",
+        "props": true
     }
 ]
