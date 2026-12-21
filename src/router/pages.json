@@ -866,5 +866,19 @@
         },
         "component": "../views/JunoVeterinary.vue",
         "props": true
+    },
+    {
+        "path": "/face-to-face-games",
+        "name": "FaceToFaceGames",
+        "meta": {
+            "page_id": "66",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "face-to-face-games",
+            "location": 0
+        },
+        "component": "../views/FaceToFaceGames.vue",
+        "props": true
     }
 ]
