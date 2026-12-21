@@ -852,5 +852,19 @@
         },
         "component": "../views/GcaiAppliedAi.vue",
         "props": true
+    },
+    {
+        "path": "/juno-veterinary",
+        "name": "JunoVeterinary",
+        "meta": {
+            "page_id": "65",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "juno-veterinary",
+            "location": 0
+        },
+        "component": "../views/JunoVeterinary.vue",
+        "props": true
     }
 ]
