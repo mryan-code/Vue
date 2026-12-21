@@ -824,5 +824,19 @@
         },
         "component": "../views/Cassi.vue",
         "props": true
+    },
+    {
+        "path": "/buildship",
+        "name": "BuildShip",
+        "meta": {
+            "page_id": "63",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "buildship",
+            "location": 0
+        },
+        "component": "../views/BuildShip.vue",
+        "props": true
     }
 ]
