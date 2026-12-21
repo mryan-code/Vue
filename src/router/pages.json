@@ -950,5 +950,33 @@
         },
         "component": "../views/GitlabDuo.vue",
         "props": true
+    },
+    {
+        "path": "/mage",
+        "name": "Mage",
+        "meta": {
+            "page_id": "72",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "mage",
+            "location": 0
+        },
+        "component": "../views/Mage.vue",
+        "props": true
+    },
+    {
+        "path": "/resume-mage",
+        "name": "ResumeMage",
+        "meta": {
+            "page_id": "73",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "resume-mage",
+            "location": 0
+        },
+        "component": "../views/ResumeMage.vue",
+        "props": true
     }
 ]
