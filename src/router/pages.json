@@ -922,5 +922,19 @@
         },
         "component": "../views/Titles.vue",
         "props": true
+        },
+    {
+        "path": "/voleon",
+        "name": "Voleon",
+        "meta": {
+            "page_id": "70",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "voleon",
+            "location": 0
+        },
+        "component": "../views/Voleon.vue",
+        "props": true
     }
 ]
