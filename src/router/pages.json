@@ -838,5 +838,19 @@
         },
         "component": "../views/BuildShip.vue",
         "props": true
+    },
+    {
+        "path": "/gcai-applied-ai",
+        "name": "GcaiAppliedAi",
+        "meta": {
+            "page_id": "64",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "gcai-applied-ai",
+            "location": 0
+        },
+        "component": "../views/GcaiAppliedAi.vue",
+        "props": true
     }
 ]
