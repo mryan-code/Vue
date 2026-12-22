@@ -992,5 +992,19 @@
         },
         "component": "../views/VeloraSolutions.vue",
         "props": true
+    },
+    {
+        "path": "/silent-witness",
+        "name": "SilentWitness",
+        "meta": {
+            "page_id": "75",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "silent-witness",
+            "location": 0
+        },
+        "component": "../views/SilentWitness.vue",
+        "props": true
     }
 ]
