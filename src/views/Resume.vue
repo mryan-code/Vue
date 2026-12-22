@@ -25,8 +25,9 @@ const appStore = useAppStore();
 				Senior Full-Stack Software Engineer with 12+ years building scalable web applications, REST
 				APIs, and real-time systems. Deep experience in telecom (Twilio/VoIP/WebSockets), with
 				strong TypeScript across the full stack — Vue.js and React on the front end, Node.js/Express
-				and PHP on the back end. I own the stack end to end, from database to deployment, with
-				rigorous testing and a focus on reliability and clean, accessible UI. A long-standing
+				and PHP on the back end. I own the stack end to end, from database to deployment through
+				GitHub Actions CI/CD, with rigorous testing and a focus on reliability and clean, accessible
+				UI. A long-standing
 				cybersecurity interest — hands-on pentesting and network security since the BackTrack era —
 				brings a security-conscious lens to design and deployment.
 			</p>
@@ -40,7 +41,7 @@ const appStore = useAppStore();
 			<p>
 				<strong>Proficient:</strong> React, Design Systems, Accessibility (WCAG), Figma, UI/UX,
 				Responsive Design, Vuetify, Tailwind, Sequelize (ORM), Swagger, AWS (RDS, ECS,
-				S3, Location Service, MediaConvert, Transcribe, Translate), Docker, CI/CD, Vercel, PM2, Redis,
+				S3, Location Service, MediaConvert, Transcribe, Translate), Docker, CI/CD (GitHub Actions), Vercel, PM2, Redis,
 				RabbitMQ, Event-Driven Architecture, Agile, NPM, MCP, Firebase, Push Notifications, Jest, Cypress, Playwright, Cursor, GitHub
 				Copilot, Claude, Mixpanel, Smartlook, Google Analytics, Error Tracking,	Joomla, Drupal, WebRTC, SSL/TLS, CORS
 			</p>
@@ -218,6 +219,11 @@ const appStore = useAppStore();
 			<p>
 				<strong>mryan-code-google-docs-to-html</strong> — published npm package converting Google Docs
 				API documents to HTML (Node.js, googleapis).
+			</p>
+			<p>
+				<strong>Production deployment infrastructure</strong> — GitHub Actions CI/CD workflows
+				deploying my portfolio and API services to Vercel and my own server over SSH, with PM2
+				process management and Docker/AWS services.
 			</p>
 
 			<p class="resumeDownloadWrapper">
