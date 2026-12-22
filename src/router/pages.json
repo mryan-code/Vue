@@ -1034,5 +1034,19 @@
         },
         "component": "../views/Solink.vue",
         "props": true
+    },
+    {
+        "path": "/hi5-recruitment",
+        "name": "Hi5Recruitment",
+        "meta": {
+            "page_id": "78",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "hi5-recruitment",
+            "location": 0
+        },
+        "component": "../views/Hi5Recruitment.vue",
+        "props": true
     }
 ]
