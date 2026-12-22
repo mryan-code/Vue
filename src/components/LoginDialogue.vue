@@ -16,6 +16,8 @@ const appStore = useAppStore();
 const email = ref("");
 const password = ref("");
 const loginMessages = ref([]);
+const forgotMode = ref(false);
+const forgotMessages = ref<string[]>([]);
 
 // // declare functions
 const loginSubmit = async (event: Event) => {
@@ -58,6 +60,18 @@ const loginRequest = async (event: Event) => {
 	}
 };
 
+const forgotRequest = async (event: Event) => {
+	event.preventDefault();
+	const result = (await API.forgotPassword(email.value)) as types.KeyValue;
+	if (result.message && Array.isArray(result.message)) {
+		forgotMessages.value = result.message as string[];
+	} else {
+		forgotMessages.value = [
+			"If that email is registered, a password reset link has been sent.",
+		];
+	}
+};
+
 onMounted(async () => {});
 </script>
 
@@ -73,7 +87,7 @@ onMounted(async () => {});
 			<div class="loginDialogue dialogue">
 				<div class="dialogueHeader">
 					<div class="dialogueTitle">
-						<h3>Login</h3>
+						<h3>{{ forgotMode ? "Forgot Password" : "Login" }}</h3>
 					</div>
 				</div>
 				<div>
@@ -84,6 +98,12 @@ onMounted(async () => {});
 								<li v-for="message in loginMessages" :key="message">{{ message }}</li>
 							</ul>
 						</div>
+					</v-card-text>
+
+					<v-card-text v-if="forgotMessages.length > 0">
+						<ul>
+							<li v-for="message in forgotMessages" :key="message">{{ message }}</li>
+						</ul>
 					</v-card-text>
 
 					<v-form id="loginForm">
@@ -106,7 +126,7 @@ onMounted(async () => {});
 						</Transition>
 
 						<Transition name="fade">
-							<div class="inputWrapper">
+							<div class="inputWrapper" v-if="!forgotMode">
 								<input
 									class="input"
 									id="passwordInput"
@@ -131,8 +151,16 @@ onMounted(async () => {});
 								<button
 									class="button primary"
 									id="loginButton"
-									@click="async (event: Event) => await loginRequest(event as Event)"
-									:disabled="email.length === 0 || password.length === 0"
+									@click="
+									async (event: Event) =>
+										forgotMode
+											? await forgotRequest(event)
+											: await loginRequest(event as Event)
+								"
+									:disabled="
+									email.length === 0 ||
+									(!forgotMode && password.length === 0)
+								"
 								>
 									<span class="buttonInitial">
 										<span class="buttonIcon">
@@ -154,6 +182,18 @@ onMounted(async () => {});
 								</button>
 							</div>
 						</Transition>
+						<div class="inputWrapper">
+							<button
+								type="button"
+								class="button link"
+								@click="
+									forgotMode = !forgotMode;
+									forgotMessages = [];
+								"
+							>
+								{{ forgotMode ? "Back to login" : "Forgot password?" }}
+							</button>
+						</div>
 					</v-form>
 				</div>
 			</div>

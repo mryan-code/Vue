@@ -161,6 +161,33 @@ class API {
 		return this.returnResponse;
 	};
 
+	forgotPassword = async (email: string): Promise<types.KeyValue> => {
+		const requestParams: types.KeyValue = {};
+		requestParams.email = email;
+		requestParams.app = "vue";
+		this.returnResponse = await this.apiRequest(
+			"POST",
+			"/forgot-password",
+			requestParams,
+		);
+		return this.returnResponse;
+	};
+
+	resetPassword = async (
+		reset_token: string,
+		password: string,
+	): Promise<types.KeyValue> => {
+		const requestParams: types.KeyValue = {};
+		requestParams.reset_token = reset_token;
+		requestParams.password = password;
+		this.returnResponse = await this.apiRequest(
+			"POST",
+			"/reset-password",
+			requestParams,
+		);
+		return this.returnResponse;
+	};
+
 	logout = async (): Promise<types.KeyValue> => {
 		const requestParams: types.KeyValue = {};
 		if (localStorage.getItem(this.appStore.loginTokenKey)) {
