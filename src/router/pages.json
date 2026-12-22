@@ -1006,5 +1006,19 @@
         },
         "component": "../views/SilentWitness.vue",
         "props": true
+    },
+    {
+        "path": "/aerovect",
+        "name": "AeroVect",
+        "meta": {
+            "page_id": "76",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "aerovect",
+            "location": 0
+        },
+        "component": "../views/AeroVect.vue",
+        "props": true
     }
 ]
