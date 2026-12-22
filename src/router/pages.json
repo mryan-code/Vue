@@ -1020,5 +1020,19 @@
         },
         "component": "../views/AeroVect.vue",
         "props": true
+    },
+    {
+        "path": "/solink",
+        "name": "Solink",
+        "meta": {
+            "page_id": "77",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "solink",
+            "location": 0
+        },
+        "component": "../views/Solink.vue",
+        "props": true
     }
 ]
