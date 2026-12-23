@@ -1132,5 +1132,19 @@
         },
         "component": "../views/AffirmStaffFrontendMarketingPrivacy.vue",
         "props": true
+    },
+    {
+        "path": "/affirm-staff-fullstack-account-management",
+        "name": "AffirmStaffFullstackAccountManagement",
+        "meta": {
+            "page_id": "85",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "affirm-staff-fullstack-account-management",
+            "location": 0
+        },
+        "component": "../views/AffirmStaffFullstackAccountManagement.vue",
+        "props": true
     }
 ]
