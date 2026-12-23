@@ -1160,5 +1160,19 @@
         },
         "component": "../views/AffirmStaffFullStackAppExperience.vue",
         "props": true
+    },
+    {
+        "path": "/fortra",
+        "name": "Fortra",
+        "meta": {
+            "page_id": "87",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "fortra",
+            "location": 0
+        },
+        "component": "../views/Fortra.vue",
+        "props": true
     }
 ]
