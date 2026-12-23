@@ -1174,5 +1174,19 @@
         },
         "component": "../views/Fortra.vue",
         "props": true
+    },
+    {
+        "path": "/foci",
+        "name": "Foci",
+        "meta": {
+            "page_id": "88",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "foci",
+            "location": 0
+        },
+        "component": "../views/Foci.vue",
+        "props": true
     }
 ]
