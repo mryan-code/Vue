@@ -1076,5 +1076,19 @@
         },
         "component": "../views/Trolley.vue",
         "props": true
+    },
+    {
+        "path": "/motion",
+        "name": "Motion",
+        "meta": {
+            "page_id": "81",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "motion",
+            "location": 0
+        },
+        "component": "../views/Motion.vue",
+        "props": true
     }
 ]
