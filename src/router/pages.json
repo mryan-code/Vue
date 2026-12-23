@@ -1104,5 +1104,19 @@
         },
         "component": "../views/TrmLabs.vue",
         "props": true
+    },
+    {
+        "path": "/affirm-staff-frontend-decisions-orchestration",
+        "name": "AffirmStaffFrontendDecisionsOrchestration",
+        "meta": {
+            "page_id": "83",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "affirm-staff-frontend-decisions-orchestration",
+            "location": 0
+        },
+        "component": "../views/AffirmStaffFrontendDecisionsOrchestration.vue",
+        "props": true
     }
 ]
