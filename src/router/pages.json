@@ -1062,5 +1062,19 @@
         },
         "component": "../views/ResetPassword.vue",
         "props": true
+    },
+    {
+        "path": "/trolley",
+        "name": "Trolley",
+        "meta": {
+            "page_id": "80",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "trolley",
+            "location": 0
+        },
+        "component": "../views/Trolley.vue",
+        "props": true
     }
 ]
