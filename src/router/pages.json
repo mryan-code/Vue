@@ -1090,5 +1090,19 @@
         },
         "component": "../views/Motion.vue",
         "props": true
+    },
+    {
+        "path": "/trm-labs",
+        "name": "TrmLabs",
+        "meta": {
+            "page_id": "82",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "trm-labs",
+            "location": 0
+        },
+        "component": "../views/TrmLabs.vue",
+        "props": true
     }
 ]
