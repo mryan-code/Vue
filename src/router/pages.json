@@ -1146,5 +1146,19 @@
         },
         "component": "../views/AffirmStaffFullstackAccountManagement.vue",
         "props": true
+    },
+    {
+        "path": "/affirm-staff-full-stack-app-experience",
+        "name": "AffirmStaffFullStackAppExperience",
+        "meta": {
+            "page_id": "86",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "affirm-staff-full-stack-app-experience",
+            "location": 0
+        },
+        "component": "../views/AffirmStaffFullStackAppExperience.vue",
+        "props": true
     }
 ]
