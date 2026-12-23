@@ -1118,5 +1118,19 @@
         },
         "component": "../views/AffirmStaffFrontendDecisionsOrchestration.vue",
         "props": true
+    },
+    {
+        "path": "/affirm-staff-frontend-marketing-privacy",
+        "name": "AffirmStaffFrontendMarketingPrivacy",
+        "meta": {
+            "page_id": "84",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "affirm-staff-frontend-marketing-privacy",
+            "location": 0
+        },
+        "component": "../views/AffirmStaffFrontendMarketingPrivacy.vue",
+        "props": true
     }
 ]
