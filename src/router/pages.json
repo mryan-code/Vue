@@ -1272,5 +1272,19 @@
         },
         "component": "../views/WmgMidFinancialOperations.vue",
         "props": true
+    },
+    {
+        "path": "/solink-video-media",
+        "name": "SolinkVideoMedia",
+        "meta": {
+            "page_id": "95",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "solink-video-media",
+            "location": 0
+        },
+        "component": "../views/SolinkVideoMedia.vue",
+        "props": true
     }
 ]
