@@ -1230,5 +1230,19 @@
         },
         "component": "../views/VouchAIProducts.vue",
         "props": true
+    },
+    {
+        "path": "/blackpoint-cyber",
+        "name": "BlackpointCyber",
+        "meta": {
+            "page_id": "92",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "blackpoint-cyber",
+            "location": 0
+        },
+        "component": "../views/BlackpointCyber.vue",
+        "props": true
     }
 ]
