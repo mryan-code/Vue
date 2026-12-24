@@ -1244,5 +1244,19 @@
         },
         "component": "../views/BlackpointCyber.vue",
         "props": true
+    },
+    {
+        "path": "/wmg-financial-operations",
+        "name": "WmgFinancialOperations",
+        "meta": {
+            "page_id": "93",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "wmg-financial-operations",
+            "location": 0
+        },
+        "component": "../views/WmgFinancialOperations.vue",
+        "props": true
     }
 ]
