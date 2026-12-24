@@ -1188,5 +1188,19 @@
         },
         "component": "../views/Foci.vue",
         "props": true
+    },
+    {
+        "path": "/beta-technologies",
+        "name": "BetaTechnologies",
+        "meta": {
+            "page_id": "89",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "beta-technologies",
+            "location": 0
+        },
+        "component": "../views/BetaTechnologies.vue",
+        "props": true
     }
 ]
