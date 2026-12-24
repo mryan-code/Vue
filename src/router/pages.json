@@ -1202,5 +1202,19 @@
         },
         "component": "../views/BetaTechnologies.vue",
         "props": true
+    },
+    {
+        "path": "/overstory",
+        "name": "Overstory",
+        "meta": {
+            "page_id": "90",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "overstory",
+            "location": 0
+        },
+        "component": "../views/Overstory.vue",
+        "props": true
     }
 ]
