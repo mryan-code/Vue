@@ -16,7 +16,6 @@ export interface AppState {
 	authenticated: boolean;
 	wss: {
 		main: WebSocket;
-		llm: WebSocket;
 	};
 	wssReadyState: number;
 	wssDialogue: boolean;
@@ -53,30 +52,6 @@ export interface AppState {
 	timezoneOptions: string[];
 	setupComplete: boolean;
 
-	selectedGuideRuleOptions: types.KeyValue[] | null;
-	selectedHardRuleOptions: types.KeyValue[] | null;
-	guideRuleOptions: types.KeyValue[];
-	hardRuleOptions: types.KeyValue[];
-
-	selectedCustomModelOption: types.KeyValue | null;
-	customModelOptions: types.KeyValue[];
-	avatarAudioLevel: number;
-	avatarResponse: string;
-	avatarIsLoading: boolean;
-	prompt: string;
-	avatarTTS: types.KeyValue | null;
-	setupDialogue: boolean;
-	avatarSettings: types.KeyValue;
-	avatarVoices: types.KeyValue[];
-	avatarPersonalities: types.KeyValue[];
-	rules: types.KeyValue[];
-	ruleKeyword: string;
-	ruleDialogue: boolean;
-	rule: types.KeyValue | null;
-	threadKeyword: string;
-	thread: types.KeyValue[];
-	showLoadMore: boolean;
-	totalAvailableThread: number;
 	watches: any[];
 	intervals: any[];
 	events: any[];
@@ -99,7 +74,6 @@ export const useAppStore = defineStore("auth", {
 		authenticated: false,
 		wss: {
 			main: null as WebSocket | null,
-			llm: null as WebSocket | null,
 		},
 		wssReadyState: 0,
 		wssDialogue: true,
@@ -138,34 +112,11 @@ export const useAppStore = defineStore("auth", {
 
 		timezoneOptions: [],
 		setupComplete: false,
-		selectedGuideRuleOptions: null,
-		guideRuleOptions: [],
-		selectedHardRuleOptions: null,
-		hardRuleOptions: [],
 
-		selectedCustomModelOption: null,
-		customModelOptions: [],
-		avatarTTS: null,
-		setupDialogue: false,
-		avatarSettings: {},
-		avatarVoices: [],
-		avatarPersonalities: [],
-		rules: [],
-		ruleKeyword: "",
-		ruleDialogue: false,
-		rule: null,
 		watches: [],
 		intervals: [],
 		events: [],
-		avatarAudioLevel: 0,
-		avatarResponse: "",
-		avatarIsLoading: false,
-		prompt: "",
 		debugTimer: moment(),
-		threadKeyword: "",
-		thread: [],
-		showLoadMore: true,
-		totalAvailableThread: 0,
 		dateFormat: "MM/DD/YYYY",
 		devDateFormat: "YYYY-MM-DD",
 		longDateFormat: "MMMM Do, YYYY",
@@ -194,7 +145,6 @@ export const useAppStore = defineStore("auth", {
 				window.location.reload();
 			}
 		},
-		async parseAIResponse() {},
 		async getUsers(
 			company_id: string | null = null,
 			department_id: string | null = null,
@@ -269,26 +219,13 @@ export const useAppStore = defineStore("auth", {
 								) {
 									console.log("settings: ", JSON.parse(JSON.stringify(this.settings)));
 								}
-								await this.getRules();
-								await this.getAvatarVoices();
-								await this.getUserAvatar();
-								await this.getThread(null, 20, false);
-								await this.scrollThread();
-								if (this.settings && this.settings.setup_complete == 0) {
-									this.setupDialogue = true;
-								}
 								if (this.wssReadyState == 0 && this.settings.user_id) {
 									const wssRes = await this.openWSS(
 										process.env.VUE_APP_ENV_WSS_URL as string,
 										this.settings.user_id as number,
 										"main",
 									);
-									const llmWssRes = await this.openWSS(
-										process.env.VUE_APP_ENV_LLM_WSS_URL as string,
-										this.settings.user_id as number,
-										"llm",
-									);
-									if (wssRes.success && llmWssRes.success) {
+									if (wssRes.success) {
 										this.wssReadyState = 1;
 									}
 								}
@@ -643,7 +580,6 @@ export const useAppStore = defineStore("auth", {
 					this.headerMenuOpen = false;
 					this.headerMenuType = "";
 					await this.closeWSS("main");
-					await this.closeWSS("llm");
 					// await this.router?.push("/");
 				}
 			}
@@ -690,229 +626,6 @@ export const useAppStore = defineStore("auth", {
 			return settings;
 		},
 
-		async toggleSetupDialogue(open: boolean = false) {
-			if (open == true) {
-				this.setupDialogue = true;
-			} else {
-				await this.completeSetup();
-				this.setupDialogue = false;
-			}
-		},
-		async completeSetup() {
-			const response = await this.API.updateUser({ user_id: this.settings.user_id as number, setup_complete: 1 });
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("completeSetup response", response);
-			}
-			if (response.success === false) {
-				console.error("Failed to complete setup:", response);
-			}
-		},
-		async getThread(promptID: number | null = null, limit: number | null = null, more: boolean = false) {
-			if (more == false) {
-				this.thread = [];
-			}
-			const response = await this.API.getThread(
-				this.threadKeyword,
-				promptID,
-				false,
-				this.settings.user_id?.toString() ?? "",
-				limit,
-			);
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("getThread response", JSON.parse(JSON.stringify(response)));
-			}
-			if (response.success === true && Array.isArray(response.results)) {
-				let prevDate: string | null = null;
-				const newThread: types.KeyValue[] = [];
-				for (const result of response.results) {
-					const item = JSON.parse(JSON.stringify(result));
-					item.time = moment(item.created).format(this.timeFormat);
-					item.date = moment(item.created).format(this.longDateFormat);
-					// if (moment(item.created).format(this.devDateFormat) != prevDate) {
-					// 	prevDate = moment(item.created).format(this.devDateFormat);
-					// 	item.date = moment(item.created).format(this.longDateFormat);
-					// }
-					if (item.mime_type) {
-						switch (item.mime_type) {
-							case "image/png":
-							case "image/jpeg":
-								item.file = '<img src="data:' + item.mime_type + ";base64," + item.base64 + '">';
-								break;
-						}
-					}
-					newThread.push(item);
-				}
-				this.totalAvailableThread = response.total_rows as number;
-				if (more == false) {
-					this.thread = newThread as types.KeyValue[];
-				}
-				return newThread as types.KeyValue[];
-			}
-		},
-		async scrollThread(upwards: boolean = false) {
-			const communicationThreadWrapper: any = document.querySelector(".threadWrapper");
-			if (communicationThreadWrapper) {
-				const communicationThread: any = communicationThreadWrapper.querySelector(".thread");
-				if (communicationThread) {
-					let scrollTop = 0;
-					if (communicationThread.clientHeight > communicationThreadWrapper.clientHeight) {
-						if (upwards) {
-							scrollTop = 0;
-						} else {
-							scrollTop = communicationThread.clientHeight;
-						}
-					}
-					communicationThreadWrapper.scrollTo({
-						top: scrollTop,
-						behavior: "smooth",
-					});
-				}
-			}
-		},
-		async getAvatarVoices() {
-			this.avatarVoices = [];
-			const response = await this.API.getAvatarVoices();
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("getAvatarVoices response", JSON.parse(JSON.stringify(response)));
-			}
-			if (response.success === true && Array.isArray(response.results)) {
-				this.avatarVoices = response.results as types.KeyValue[];
-			}
-		},
-		async getUserAvatar() {
-			this.avatarSettings = {};
-			this.avatarPersonalities = [];
-			const response = await this.API.getUserAvatar(this.settings.user_id?.toString() ?? "");
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("getUserAvatar response", JSON.parse(JSON.stringify(response)));
-			}
-			if (response.success == true && Array.isArray(response.results)) {
-				const avatarRows = response.results as types.KeyValue[];
-				if (avatarRows.length > 0) {
-					await this.updateUserAvatarPersona(avatarRows[0] as types.KeyValue);
-				}
-			}
-		},
-		async updateUserAvatarPersona(tempAvatarSettings: types.KeyValue) {
-			this.avatarPersonalities = [];
-			this.avatarSettings = {};
-			for (const [key, value] of Object.entries(tempAvatarSettings)) {
-				if (key.startsWith("persona_")) {
-					const personalityOption = key.replace("persona_", "").toLowerCase().split("_");
-					this.avatarPersonalities.push({
-						key: key,
-						startLabel: personalityOption[0] ?? "",
-						endLabel: personalityOption[1] ?? "",
-						value: value as types.KeyValue[string],
-					});
-				}
-				this.avatarSettings[key] = value as types.KeyValue[string];
-			}
-		},
-		async saveUserAvatar(tempAvatarSettings: types.KeyValue) {
-			await this.updateUserAvatarPersona(tempAvatarSettings);
-			const response = await this.API.saveUserAvatar(tempAvatarSettings);
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("saveUserAvatar response", JSON.parse(JSON.stringify(response)));
-			}
-			if (response.success === true) {
-				await this.completeSetup();
-			}
-		},
-		// 		async createEmptyRule((): Rule => ({
-		// 	global_rule_id: null,
-		// 	summary: "",
-		// 	rule: "",
-		// 	strict: 1,
-		// 	deleted: 0,
-		// }	;
-		async getRules() {
-			this.rules = [];
-			let response = await this.API.getRules(this.ruleKeyword);
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("getRules response", response);
-			}
-			this.rules = response.results as types.KeyValue[];
-		},
-		async toggleRuleDialog(toggle: boolean, tempRule: types.KeyValue | null = null) {
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("toggleRuleDialog toggle", toggle);
-				console.log("toggleRuleDialog tempRule", tempRule);
-			}
-			if (toggle) {
-				if (tempRule !== null) {
-					this.rule = { ...tempRule };
-				} else {
-					this.rule = {
-						global_rule_id: null,
-						summary: "",
-						rule: "",
-						strict: 1,
-						deleted: 0,
-					};
-				}
-			} else {
-				this.rule = null;
-			}
-			this.ruleDialogue = toggle;
-		},
-		async addRule(tempRule: types.KeyValue) {
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("editRule tempRule", tempRule);
-			}
-			const response = await this.API.addRule(tempRule);
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("addRule response", response);
-			}
-			if (response.success === true) {
-				if (this.ruleDialogue === true) {
-					await this.toggleRuleDialog(false);
-				}
-				await this.getRules();
-				// this.rule = functions.createEmptyKey();
-			} else {
-				console.error("Failed to add rule:", response);
-			}
-		},
-		async saveRule(tempRule: types.KeyValue) {
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("saveRule tempRule", tempRule);
-			}
-			const response = await this.API.saveRule(tempRule);
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("saveRule response", response);
-			}
-			if (response.success === true) {
-				await this.getRules();
-				// rule.value = createEmptyRule();
-				if (this.ruleDialogue === true) {
-					await this.toggleRuleDialog(false);
-				}
-			} else {
-				console.error("Failed to save rule:", response);
-			}
-		},
-		async deleteRule(tempRule: types.KeyValue) {
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("deleteRule tempRule", tempRule);
-			}
-			const response = await this.API.deleteRule(tempRule);
-			if (this.globalVars.GLOBAL_DEBUG_LEVEL == "debug" || this.globalVars.DEBUG_USER == "foobar") {
-				console.log("deleteRule response", response);
-			}
-			if (response.success === true) {
-				await this.getRules();
-				// rule.value = createEmptyRule();
-				if (this.ruleDialogue === true) {
-					await this.toggleRuleDialog(false);
-				}
-			} else {
-				console.error("Failed to delete rule:", response);
-			}
-		},
-		async copyRule(tempRule: types.KeyValue) {
-			await this.addRule(tempRule);
-		},
 		async buttonFeedback(element: HTMLElement, pending = false, success = false, error = false) {
 			if (element) {
 				const buttonFeedback: HTMLElement | null = element.querySelector(

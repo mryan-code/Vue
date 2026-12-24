@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { onBeforeUnmount, onMounted, ref, type Component } from "vue";
-import { ArrowDown, Bot, Code, Cpu, LogIn, Puzzle, Search, Server, Sparkles } from "@lucide/vue";
+import { ArrowDown, Bot, Code, Cpu, LogIn, Puzzle, Search, Server } from "@lucide/vue";
 
 // The home page is now a landing in the shape of the Freebuff desktop page.
 // The copy is the previous bio, split into a hero, a stack card, page links, and an FAQ.
@@ -65,12 +65,6 @@ const pages: LandingPage[] = [
 		note: "The frontend work on this site.",
 		to: "/portfolio",
 		icon: Puzzle,
-	},
-	{
-		title: "Storm Zero",
-		note: "The AI API, kept separate and behind authentication.",
-		to: "/storm-zero",
-		icon: Sparkles,
 	},
 	{
 		title: "OSINT",
@@ -361,7 +355,6 @@ const faqs: LandingFaq[] = [
 			<nav>
 				<router-link to="/">Home</router-link>
 				<router-link to="/portfolio">Portfolio</router-link>
-				<router-link to="/storm-zero">Storm Zero</router-link>
 				<router-link to="/osint">OSINT</router-link>
 				<router-link to="/login">Login</router-link>
 			</nav>
