@@ -1286,5 +1286,19 @@
         },
         "component": "../views/SolinkVideoMedia.vue",
         "props": true
+    },
+    {
+        "path": "/betterup-legal-technology",
+        "name": "BetterupLegalTechnology",
+        "meta": {
+            "page_id": "96",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "betterup-legal-technology",
+            "location": 0
+        },
+        "component": "../views/BetterupLegalTechnology.vue",
+        "props": true
     }
 ]
