@@ -1216,5 +1216,19 @@
         },
         "component": "../views/Overstory.vue",
         "props": true
+    },
+    {
+        "path": "/vouch-ai-products",
+        "name": "VouchAIProducts",
+        "meta": {
+            "page_id": "91",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "vouch-ai-products",
+            "location": 0
+        },
+        "component": "../views/VouchAIProducts.vue",
+        "props": true
     }
 ]
