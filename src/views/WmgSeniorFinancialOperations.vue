@@ -2,7 +2,7 @@
 import CoverAddon from "@/components/CoverAddon.vue";
 </script>
 <template>
-	<div class="wmgFinancialOperationsContainer">
+	<div class="wmgSeniorFinancialOperationsContainer">
 		<div class="pageTitle"><h1>Matt Ryan — Cover Letter for Warner Music Group</h1></div>
 		<div class="pageContent coverLetter">
 			<p>Dear Warner Music Group Team,</p>

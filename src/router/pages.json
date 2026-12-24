@@ -1246,17 +1246,17 @@
         "props": true
     },
     {
-        "path": "/wmg-financial-operations",
-        "name": "WmgFinancialOperations",
+        "path": "/wmg-senior-financial-operations",
+        "name": "WmgSeniorFinancialOperations",
         "meta": {
             "page_id": "93",
             "auth_required": 3,
             "icon": null,
             "auth_level": 3,
-            "slug": "wmg-financial-operations",
+            "slug": "wmg-senior-financial-operations",
             "location": 0
         },
-        "component": "../views/WmgFinancialOperations.vue",
+        "component": "../views/WmgSeniorFinancialOperations.vue",
         "props": true
     }
 ]
