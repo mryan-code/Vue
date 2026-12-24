@@ -1258,5 +1258,19 @@
         },
         "component": "../views/WmgSeniorFinancialOperations.vue",
         "props": true
+    },
+    {
+        "path": "/wmg-mid-financial-operations",
+        "name": "WmgMidFinancialOperations",
+        "meta": {
+            "page_id": "94",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "wmg-mid-financial-operations",
+            "location": 0
+        },
+        "component": "../views/WmgMidFinancialOperations.vue",
+        "props": true
     }
 ]
