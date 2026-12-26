@@ -1286,5 +1286,19 @@
         },
         "component": "../views/BetterupLegalTechnology.vue",
         "props": true
+    },
+    {
+        "path": "/feathery-platform",
+        "name": "FeatheryPlatform",
+        "meta": {
+            "page_id": "97",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "feathery-platform",
+            "location": 0
+        },
+        "component": "../views/FeatheryPlatform.vue",
+        "props": true
     }
 ]
