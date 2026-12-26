@@ -1300,5 +1300,19 @@
         },
         "component": "../views/FeatheryPlatform.vue",
         "props": true
+    },
+    {
+        "path": "/globallogic-front-end",
+        "name": "GlobalLogicFrontEnd",
+        "meta": {
+            "page_id": "98",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "globallogic-front-end",
+            "location": 0
+        },
+        "component": "../views/GlobalLogicFrontEnd.vue",
+        "props": true
     }
 ]
