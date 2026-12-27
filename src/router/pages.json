@@ -1328,5 +1328,19 @@
         },
         "component": "../views/AbcFitnessVoiceAi.vue",
         "props": true
+    },
+    {
+        "path": "/relay-senior-software-engineer-ii",
+        "name": "RelaySeniorSoftwareEngineerIi",
+        "meta": {
+            "page_id": "100",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "relay-senior-software-engineer-ii",
+            "location": 0
+        },
+        "component": "../views/RelaySeniorSoftwareEngineerIi.vue",
+        "props": true
     }
 ]
