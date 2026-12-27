@@ -1342,5 +1342,19 @@
         },
         "component": "../views/RelaySeniorSoftwareEngineerIi.vue",
         "props": true
+    },
+    {
+        "path": "/true-talent-senior-staff-software-engineer",
+        "name": "TrueTalentSeniorStaffSoftwareEngineer",
+        "meta": {
+            "page_id": "101",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "true-talent-senior-staff-software-engineer",
+            "location": 0
+        },
+        "component": "../views/TrueTalentSeniorStaffSoftwareEngineer.vue",
+        "props": true
     }
 ]
