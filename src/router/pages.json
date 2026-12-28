@@ -1356,5 +1356,19 @@
         },
         "component": "../views/TrueTalentSeniorStaffSoftwareEngineer.vue",
         "props": true
+    },
+    {
+        "path": "/clearsulting-forward-deployed-ai",
+        "name": "ClearsultingForwardDeployedAi",
+        "meta": {
+            "page_id": "102",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "clearsulting-forward-deployed-ai",
+            "location": 0
+        },
+        "component": "../views/ClearsultingForwardDeployedAi.vue",
+        "props": true
     }
 ]
