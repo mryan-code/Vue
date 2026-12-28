@@ -1412,5 +1412,19 @@
         },
         "component": "../views/GlobalTravelAgency.vue",
         "props": true
+    },
+    {
+        "path": "/xsolla-tech-lead",
+        "name": "XsollaTechLead",
+        "meta": {
+            "page_id": "106",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "xsolla-tech-lead",
+            "location": 0
+        },
+        "component": "../views/XsollaTechLead.vue",
+        "props": true
     }
 ]
