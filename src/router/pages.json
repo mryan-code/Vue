@@ -1398,5 +1398,19 @@
         },
         "component": "../views/WiserStaffSoftwareEngineer.vue",
         "props": true
+    },
+    {
+        "path": "/global-travel-agency",
+        "name": "GlobalTravelAgency",
+        "meta": {
+            "page_id": "105",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "global-travel-agency",
+            "location": 0
+        },
+        "component": "../views/GlobalTravelAgency.vue",
+        "props": true
     }
 ]
