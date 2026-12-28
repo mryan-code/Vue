@@ -1370,5 +1370,19 @@
         },
         "component": "../views/ClearsultingForwardDeployedAi.vue",
         "props": true
+    },
+    {
+        "path": "/wiser-polaris-matching",
+        "name": "WiserPolarisMatching",
+        "meta": {
+            "page_id": "103",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "wiser-polaris-matching",
+            "location": 0
+        },
+        "component": "../views/WiserPolarisMatching.vue",
+        "props": true
     }
 ]
