@@ -1384,5 +1384,19 @@
         },
         "component": "../views/WiserPolarisMatching.vue",
         "props": true
+    },
+    {
+        "path": "/wiser-staff-software-engineer",
+        "name": "WiserStaffSoftwareEngineer",
+        "meta": {
+            "page_id": "104",
+            "auth_required": 3,
+            "icon": null,
+            "auth_level": 3,
+            "slug": "wiser-staff-software-engineer",
+            "location": 0
+        },
+        "component": "../views/WiserStaffSoftwareEngineer.vue",
+        "props": true
     }
 ]
