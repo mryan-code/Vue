@@ -1426,5 +1426,19 @@
         },
         "component": "../views/XsollaTechLead.vue",
         "props": true
-    }
+    },
+	{
+		"path": "/surge",
+		"name": "Surge",
+		"meta": {
+			"page_id": "107",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "surge",
+			"location": 0
+		},
+		"component": "../views/Surge.vue",
+		"props": true
+	}
 ]
