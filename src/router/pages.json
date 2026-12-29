@@ -1454,5 +1454,19 @@
 		},
 		"component": "../views/InfiniteWatch.vue",
 		"props": true
+	},
+	{
+		"path": "/datatonic",
+		"name": "Datatonic",
+		"meta": {
+			"page_id": "109",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "datatonic",
+			"location": 0
+		},
+		"component": "../views/Datatonic.vue",
+		"props": true
 	}
 ]
