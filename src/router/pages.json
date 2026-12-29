@@ -1524,5 +1524,19 @@
 		},
 		"component": "../views/Chargeblast.vue",
 		"props": true
+	},
+	{
+		"path": "/narwhal",
+		"name": "Narwhal",
+		"meta": {
+			"page_id": "114",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "narwhal",
+			"location": 0
+		},
+		"component": "../views/Narwhal.vue",
+		"props": true
 	}
 ]
