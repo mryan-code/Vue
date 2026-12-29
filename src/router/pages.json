@@ -1482,5 +1482,19 @@
 		},
 		"component": "../views/Clearer.vue",
 		"props": true
+	},
+	{
+		"path": "/playabl",
+		"name": "Playabl",
+		"meta": {
+			"page_id": "111",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "playabl",
+			"location": 0
+		},
+		"component": "../views/Playabl.vue",
+		"props": true
 	}
 ]
