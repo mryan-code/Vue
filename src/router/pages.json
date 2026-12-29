@@ -1510,5 +1510,19 @@
 		},
 		"component": "../views/ElevenXAgents.vue",
 		"props": true
+	},
+	{
+		"path": "/chargeblast",
+		"name": "Chargeblast",
+		"meta": {
+			"page_id": "113",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "chargeblast",
+			"location": 0
+		},
+		"component": "../views/Chargeblast.vue",
+		"props": true
 	}
 ]
