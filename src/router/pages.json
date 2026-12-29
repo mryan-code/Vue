@@ -1468,5 +1468,19 @@
 		},
 		"component": "../views/Datatonic.vue",
 		"props": true
+	},
+	{
+		"path": "/clearer",
+		"name": "Clearer",
+		"meta": {
+			"page_id": "110",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "clearer",
+			"location": 0
+		},
+		"component": "../views/Clearer.vue",
+		"props": true
 	}
 ]
