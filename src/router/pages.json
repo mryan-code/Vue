@@ -1496,5 +1496,19 @@
 		},
 		"component": "../views/Playabl.vue",
 		"props": true
+	},
+	{
+		"path": "/11x-agents",
+		"name": "ElevenXAgents",
+		"meta": {
+			"page_id": "112",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "11x-agents",
+			"location": 0
+		},
+		"component": "../views/ElevenXAgents.vue",
+		"props": true
 	}
 ]
