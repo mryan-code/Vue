@@ -1580,5 +1580,19 @@
 		},
 		"component": "../views/HtdFeDev.vue",
 		"props": true
+	}	,
+	{
+		"path": "/caretrading",
+		"name": "CareTrading",
+		"meta": {
+			"page_id": "118",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "caretrading",
+			"location": 0
+		},
+		"component": "../views/CareTrading.vue",
+		"props": true
 	}
 ]
