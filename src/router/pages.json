@@ -1608,5 +1608,19 @@
 		},
 		"component": "../views/Zaui.vue",
 		"props": true
+	}	,
+	{
+		"path": "/espresso-labs",
+		"name": "EspressoLabs",
+		"meta": {
+			"page_id": "120",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "espresso-labs",
+			"location": 0
+		},
+		"component": "../views/EspressoLabs.vue",
+		"props": true
 	}
 ]
