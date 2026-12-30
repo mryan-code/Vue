@@ -1552,5 +1552,19 @@
 		},
 		"component": "../views/Guusto.vue",
 		"props": true
+	},
+	{
+		"path": "/snout",
+		"name": "Snout",
+		"meta": {
+			"page_id": "116",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "snout",
+			"location": 0
+		},
+		"component": "../views/Snout.vue",
+		"props": true
 	}
 ]
