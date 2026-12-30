@@ -1538,5 +1538,19 @@
 		},
 		"component": "../views/Narwhal.vue",
 		"props": true
+	},
+	{
+		"path": "/guusto",
+		"name": "Guusto",
+		"meta": {
+			"page_id": "115",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "guusto",
+			"location": 0
+		},
+		"component": "../views/Guusto.vue",
+		"props": true
 	}
 ]
