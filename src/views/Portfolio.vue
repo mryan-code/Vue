@@ -9,11 +9,13 @@ import moment from "moment-timezone";
 import { VueDraggable as draggable } from "vue-draggable-plus";
 import Charts from "@/views/Charts.vue";
 import Lists from "@/views/Lists.vue";
+import { useRoute } from "vue-router";
 // Deprecated: node-canvas is a Node native binding. Puzzle tiles are sliced with the browser HTML5 canvas instead.
 // import { createCanvas, loadImage } from "canvas";
 
 const API = new APIClass();
 const appStore = useAppStore();
+const route = useRoute();
 
 const picturePuzzleGridSize = ref(3);
 const picturePuzzleGridSizeOptions = [3, 6, 9];
@@ -369,6 +371,26 @@ const getPicturePuzzleImages = async () => {
 		}
 	}
 };
+const portfolioAnchorIds = new Set(["picturepuzzle", "dataviz", "dynamiclists"]);
+
+// The puzzle loads asynchronously and changes the height above the later sections,
+// so align a direct hash link again after that content has rendered.
+const scrollToPortfolioAnchor = async () => {
+	const anchorId = route.hash.replace(/^#/, "");
+	if (!portfolioAnchorIds.has(anchorId)) {
+		return;
+	}
+	await nextTick();
+	document.getElementById(anchorId)?.scrollIntoView({ behavior: "smooth", block: "start" });
+};
+
+watch(
+	() => route.hash,
+	() => {
+		void scrollToPortfolioAnchor();
+	},
+);
+
 onMounted(async () => {
 	await getPicturePuzzleImages()
 		.then(async () => {
@@ -377,6 +399,7 @@ onMounted(async () => {
 		.catch((error) => {
 			console.error("Error getting picture puzzle images: ", error);
 		});
+	await scrollToPortfolioAnchor();
 });
 
 onBeforeUnmount(() => {
@@ -390,7 +413,7 @@ onBeforeUnmount(() => {
 	</div>
 	<div class="pageContent">
 		<div class="portfolio">
-			<div class="portfolioItem">
+			<section id="picturepuzzle" class="portfolioItem">
 				<div class="portfolioItemTitle">
 					<h2>Picture Puzzle</h2>
 				</div>
@@ -490,9 +513,9 @@ onBeforeUnmount(() => {
 						></div>
 					</draggable>
 				</div>
-			</div>
+			</section>
 
-			<div class="portfolioItem">
+			<section id="dataviz" class="portfolioItem">
 				<div class="portfolioItemTitle">
 					<h2>Data Viz</h2>
 				</div>
@@ -502,8 +525,8 @@ onBeforeUnmount(() => {
 				<div class="portfolioItemContent">
 					<Charts embedded />
 				</div>
-			</div>
-			<div class="portfolioItem">
+			</section>
+			<section id="dynamiclists" class="portfolioItem">
 				<div class="portfolioItemTitle">
 					<h2>Dynamic Lists</h2>
 				</div>
@@ -513,7 +536,7 @@ onBeforeUnmount(() => {
 				<div class="portfolioItemContent">
 					<Lists embedded />
 				</div>
-			</div>
+			</section>
 		</div>
 	</div>
 </template>

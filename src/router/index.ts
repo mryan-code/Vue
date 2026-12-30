@@ -33,9 +33,20 @@ function toRouteRecord(page: PageRouteDefinition): RouteRecordRaw {
 
 const pages = (pagesJson as PageRouteDefinition[]).map(toRouteRecord);
 
+const portfolioAnchors = new Set(["#picturepuzzle", "#dataviz", "#dynamiclists"]);
+
 const router = createRouter({
 	history: createWebHistory(),
 	routes: pages,
+	scrollBehavior(to, _from, savedPosition) {
+		if (to.path === "/portfolio" && portfolioAnchors.has(to.hash)) {
+			return { el: to.hash, behavior: "smooth" };
+		}
+		if (savedPosition) {
+			return savedPosition;
+		}
+		return false;
+	},
 });
 
 // Vue Router no longer uses the next() callback; returning a location or nothing replaces it.
