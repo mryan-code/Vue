@@ -1594,5 +1594,19 @@
 		},
 		"component": "../views/CareTrading.vue",
 		"props": true
+	}	,
+	{
+		"path": "/zaui",
+		"name": "Zaui",
+		"meta": {
+			"page_id": "119",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "zaui",
+			"location": 0
+		},
+		"component": "../views/Zaui.vue",
+		"props": true
 	}
 ]
