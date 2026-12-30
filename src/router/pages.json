@@ -1566,5 +1566,19 @@
 		},
 		"component": "../views/Snout.vue",
 		"props": true
+	}	,
+	{
+		"path": "/htd-fe-dev",
+		"name": "HtdFeDev",
+		"meta": {
+			"page_id": "117",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "htd-fe-dev",
+			"location": 0
+		},
+		"component": "../views/HtdFeDev.vue",
+		"props": true
 	}
 ]
