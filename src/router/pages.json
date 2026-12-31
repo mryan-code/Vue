@@ -1652,4 +1652,19 @@
 		"component": "../views/NucleusInstitute.vue",
 		"props": true
 	}
+	,
+	{
+		"path": "/jd-power-analytics",
+		"name": "JdPowerAnalytics",
+		"meta": {
+			"page_id": "123",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "jd-power-analytics",
+			"location": 0
+		},
+		"component": "../views/JdPowerAnalytics.vue",
+		"props": true
+	}
 ]
