@@ -1682,4 +1682,19 @@
 		"component": "../views/Diversico.vue",
 		"props": true
 	}
+	,
+	{
+		"path": "/eventnoire",
+		"name": "Eventnoire",
+		"meta": {
+			"page_id": "125",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "eventnoire",
+			"location": 0
+		},
+		"component": "../views/Eventnoire.vue",
+		"props": true
+	}
 ]
