@@ -1637,4 +1637,19 @@
 		"component": "../views/WealthsimpleFamilyProducts.vue",
 		"props": true
 	}
+	,
+	{
+		"path": "/nucleus-institute",
+		"name": "NucleusInstitute",
+		"meta": {
+			"page_id": "122",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "nucleus-institute",
+			"location": 0
+		},
+		"component": "../views/NucleusInstitute.vue",
+		"props": true
+	}
 ]
