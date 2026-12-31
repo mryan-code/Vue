@@ -614,11 +614,18 @@ export const useAppStore = defineStore("auth", {
 			}
 
 			//role
+			// API returns Role as a single object (User belongsTo Role);
+			// older shape was an array. Handle both, otherwise settings.role
+			// stays the integer column and role.auth_level is undefined,
+			// which hides every menu route when logged in.
 			if (settings.Role) {
-				if (Array.isArray(settings.Role) && settings.Role.length > 0) {
-					settings.role = JSON.parse(JSON.stringify((settings.Role as types.KeyValue[])[0]));
-					this.userRole = (settings.Role as types.KeyValue[])[0].name as string;
-					this.userAuth = (settings.Role as types.KeyValue[])[0].auth_level as number;
+				const role = Array.isArray(settings.Role)
+					? (settings.Role as types.KeyValue[])[0]
+					: (settings.Role as types.KeyValue);
+				if (role) {
+					settings.role = JSON.parse(JSON.stringify(role));
+					this.userRole = role.name as string;
+					this.userAuth = role.auth_level as number;
 					delete settings.Role;
 				}
 			}

@@ -219,6 +219,7 @@ onUnmounted(async () => {
 														(appStore.authenticated == true &&
 															(page.meta.auth_required == 1 ||
 																page.meta.auth_required == 3) &&
+															page.meta.location == 1 &&
 															appStore.settings.role &&
 															appStore.settings.role.auth_level <=
 																page.meta.auth_level) ||
