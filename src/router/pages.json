@@ -1667,4 +1667,19 @@
 		"component": "../views/JdPowerAnalytics.vue",
 		"props": true
 	}
+	,
+	{
+		"path": "/diversico",
+		"name": "Diversico",
+		"meta": {
+			"page_id": "124",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "diversico",
+			"location": 0
+		},
+		"component": "../views/Diversico.vue",
+		"props": true
+	}
 ]
