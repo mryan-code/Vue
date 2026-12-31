@@ -1622,5 +1622,19 @@
 		},
 		"component": "../views/EspressoLabs.vue",
 		"props": true
+	}	,
+	{
+		"path": "/wealthsimple-family-products",
+		"name": "WealthsimpleFamilyProducts",
+		"meta": {
+			"page_id": "121",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "wealthsimple-family-products",
+			"location": 0
+		},
+		"component": "../views/WealthsimpleFamilyProducts.vue",
+		"props": true
 	}
 ]
