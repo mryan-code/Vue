@@ -1727,4 +1727,19 @@
 		"component": "../views/Chat.vue",
 		"props": true
 	}
+	,
+	{
+		"path": "/pockethealth-conductor",
+		"name": "PockethealthConductor",
+		"meta": {
+			"page_id": "128",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "pockethealth-conductor",
+			"location": 0
+		},
+		"component": "../views/PockethealthConductor.vue",
+		"props": true
+	}
 ]
