@@ -1742,4 +1742,19 @@
 		"component": "../views/PockethealthConductor.vue",
 		"props": true
 	}
+	,
+	{
+		"path": "/canadavisa",
+		"name": "CanadaVisa",
+		"meta": {
+			"page_id": "129",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "canadavisa",
+			"location": 0
+		},
+		"component": "../views/CanadaVisa.vue",
+		"props": true
+	}
 ]
