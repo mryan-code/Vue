@@ -1757,4 +1757,19 @@
 		"component": "../views/CanadaVisa.vue",
 		"props": true
 	}
+	,
+	{
+		"path": "/maple-ai",
+		"name": "MapleAi",
+		"meta": {
+			"page_id": "130",
+			"auth_required": 3,
+			"icon": null,
+			"auth_level": 3,
+			"slug": "maple-ai",
+			"location": 0
+		},
+		"component": "../views/MapleAi.vue",
+		"props": true
+	}
 ]
